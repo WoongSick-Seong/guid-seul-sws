@@ -32,3 +32,6 @@ Each place and venue in data/content.json and data/venues.json has a direct guid
 - Replaced the unavailable Seoul City transport URL with https://english.seoul.go.kr/service/movement/public-transportation/ and the English subway/transport-card guides.
 - Rechecked guide and venue source pages and replaced known redirected/unavailable or less specific pages with verified alternatives where available. External providers can still change pages or block automated crawlers.
 - Quick translation: local saved English/Korean phrases; other sentences open Google Translate's web page only on user action. ChatGPT remains the conversation option. No translation API key, no promise of arbitrary offline translation.
+
+## v2.0.3 interpreter simplification
+Korean tab opens Google Translate (https://translate.google.com/) or ChatGPT (https://chatgpt.com/) directly. No microphone or arbitrary translation inside the guide. Saved Korean phrases retain device text-to-speech.
