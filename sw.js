@@ -1,5 +1,5 @@
 // v2: full static guide cache; network-only for external services.
-const CACHE='seoul-adventure-guid-seul-sws-2026-12-25-v2.0.1';
+const CACHE='seoul-adventure-guid-seul-sws-2026-12-25-v2.0.2';
 const CORE=[
   "./",
   "./index.html",

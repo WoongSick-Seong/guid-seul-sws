@@ -6,7 +6,7 @@
     "kind": "transit",
     "description": "Look for the subway symbol and station name. Check line number, direction and final destination in the map app.",
     "tip": "Buy or load a T-money card at a convenience store or station machine. Tap in and out; follow transfer signs without exiting the paid area unless instructed.",
-    "source": "https://english.seoul.go.kr/service/movement/transportation/",
+    "source": "https://english.seoul.go.kr/service/movement/public-transportation/",
     "comic": "common-1",
     "dialogue": [
       "Which line do we need?",
@@ -32,7 +32,7 @@
     "kind": "transit",
     "description": "Use a map app to confirm the bus number, direction and stop. The same number may serve the opposite side of the road.",
     "tip": "Tap your card on boarding and before exiting. Press the stop button before your stop; allow others to get off safely. Transfer discounts have conditions; use the same card.",
-    "source": "https://english.seoul.go.kr/service/movement/transportation/",
+    "source": "https://english.seoul.go.kr/service/movement/public-transportation/",
     "comic": "common-2",
     "dialogue": [
       "This is our bus stop.",
@@ -57,7 +57,7 @@
     "kind": "transit",
     "description": "Check the correct station exit in your map app, then navigate the final walking segment.",
     "tip": "If stairs or winter ice are a problem, choose a lift or a different safe exit. Stop somewhere clear of foot traffic before checking your phone.",
-    "source": "https://english.seoul.go.kr/service/movement/transportation/",
+    "source": "https://english.seoul.go.kr/service/movement/public-transportation/2-subway/",
     "comic": "common-3",
     "dialogue": [
       "Which exit is closest?",
@@ -82,7 +82,7 @@
     "kind": "transit",
     "description": "A rechargeable transport card is useful for subway and bus rides. Buy or recharge at participating convenience stores or compatible station machines.",
     "tip": "Ask whether cash is required for loading. Check your balance at a machine or store and carry a little cash. Tap one card per traveler; use the same card for a transfer.",
-    "source": "https://english.seoul.go.kr/service/movement/transportation/",
+    "source": "https://english.visitseoul.net/getting-around-seoul",
     "comic": "common-1",
     "dialogue": [
       "Can I charge this card?",
@@ -219,7 +219,7 @@
     "kind": "place",
     "description": "A broad public square framed by mountains, palace gates and Seoul city life.",
     "tip": "Enjoy the light festival if it is running, or take photos of the statues and architecture in daylight. Go to the palace before its closing time.",
-    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=93163",
+    "source": "https://english.visitseoul.net/artsinseoul/Gwanghwamun/ENN3p8scu",
     "comic": "historic-2",
     "dialogue": [
       "Welcome to historic Seoul.",
@@ -307,7 +307,7 @@
     "kind": "shopping",
     "description": "Browse seasonal crafts at Gwanghwamun Market while it is open. After Jan 10, try the independent shops in Insadong instead.",
     "tip": "Pick a Korean design postcard, magnet or small handmade accessory. Bring it home as your memory of winter in Seoul.",
-    "source": "https://www.winterfestival.co.kr/en/program-festivals",
+    "source": "https://english.seoul.go.kr/goods-shop-kr-v31-english/",
     "comic": "festivals-1",
     "dialogue": [
       "What would remind us of this day?",
@@ -450,7 +450,7 @@
     "kind": "place",
     "description": "A craft-filled street of tea, traditional paper, ceramics and contemporary small shops.",
     "tip": "Explore Ssamziegil, browsing unique handmade items. Ask before taking pictures inside crafts stores.",
-    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=44678",
+    "source": "https://english.visitseoul.net/attractions/Insa-dong/ENP000080",
     "comic": "hanok-4",
     "dialogue": [
       "Such lovely handmade things.",
@@ -472,7 +472,7 @@
     "kind": "shopping",
     "description": "Find hanji stationery, ceramic cups, textiles or a small mother-of-pearl design keepsake in Insadong.",
     "tip": "Verify material and price with the shop; actual mother-of-pearl is different from imitation.",
-    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=44678",
+    "source": "https://english.visitseoul.net/attractions/Insa-dong/ENP000080",
     "comic": "hanok-4",
     "dialogue": [
       "What would remind us of this day?",
@@ -633,8 +633,8 @@
     "query": "동대문디자인플라자 서울",
     "extraLinks": [
       {
-        "label": "DDP official site",
-        "url": "https://ddp.or.kr/"
+        "label": "DDP visitor information",
+        "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=67162"
       }
     ],
     "stamp": {
@@ -701,7 +701,7 @@
     "kind": "shopping",
     "description": "Browse design souvenirs, stationery or small fashion accessories around DDP.",
     "tip": "DDP shops and exhibitions vary by date; consult the official site or map listing.",
-    "source": "https://ddp.or.kr/",
+    "source": "https://english.seoul.go.kr/goods-shop-kr-v31-english/",
     "comic": "ddp-3",
     "dialogue": [
       "What would remind us of this day?",
@@ -775,7 +775,7 @@
     "kind": "place",
     "description": "Converted warehouses, local designer labels, beauty shops and pop-up stores.",
     "tip": "Pop-ups rotate; use current map listings. Do not assume reservations, products or opening hours are fixed.",
-    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140737",
+    "source": "https://english.visitseoul.net/area/Yeonmujang-gil/ENP7u7jrk",
     "comic": "seongsu-3",
     "dialogue": [
       "That old warehouse is now a shop.",
@@ -826,7 +826,7 @@
     "kind": "shopping",
     "description": "Browse a local design or fashion accessory in Seongsu; choose an item you will actually use.",
     "tip": "Check store listing and openings. A postcard, small bag or skincare item makes a practical keepsake.",
-    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140737",
+    "source": "https://english.visitseoul.net/area/Yeonmujang-gil/ENP7u7jrk",
     "comic": "seongsu-3",
     "dialogue": [
       "What would remind us of this day?",
@@ -896,7 +896,7 @@
     "kind": "place",
     "description": "Young fashion, music, small shops and casual food in a walkable neighborhood.",
     "tip": "Busking is not guaranteed. Give performers and pedestrians space; check current venue and show hours.",
-    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=86853",
+    "source": "https://english.visitseoul.net/nature/HONGDAE-R1/ENPidz0r2",
     "comic": "hongdae-3",
     "dialogue": [
       "I can hear music!",
@@ -947,7 +947,7 @@
     "kind": "shopping",
     "description": "Find a Korean character keyring, independent artist sticker or small stationery item near Hongdae.",
     "tip": "Check current stores; do not feel obliged to buy. Ask prices before checkout.",
-    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140737",
+    "source": "https://english.visitseoul.net/nature/HONGDAE-R1/ENPidz0r2",
     "comic": "hongdae-3",
     "dialogue": [
       "What would remind us of this day?",
@@ -969,7 +969,7 @@
     "kind": "place",
     "description": "Finish with a walk on the lively pedestrian streets or a quiet hot chocolate indoors.",
     "tip": "Stay together in crowds and choose an easy route to the subway. Check the external map for last-train or bus information.",
-    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=86853",
+    "source": "https://english.visitseoul.net/nature/HONGDAE-R1/ENPidz0r2",
     "comic": "hongdae-4",
     "dialogue": [
       "Let's wander a little longer.",
@@ -991,7 +991,7 @@
     "kind": "place",
     "description": "An everyday Seoul market with quick snacks and takeout.",
     "tip": "Small stalls may have different hours, cash/card policies and queues. Order politely without blocking narrow market lanes.",
-    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=62735",
+    "source": "https://english.visitseoul.net/area/Mangwon-Market/ENP037950",
     "comic": "mangwon-2",
     "dialogue": [
       "So many little food stalls.",
@@ -1064,7 +1064,7 @@
     "kind": "shopping",
     "description": "Choose a packaged Korean snack or a wrapped treat for later at Mangwon Market.",
     "tip": "Check storage instructions and ingredient labels. Buy perishable foods only if you can store them properly.",
-    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=62735",
+    "source": "https://english.visitseoul.net/area/Mangwon-Market/ENP037950",
     "comic": "mangwon-2",
     "dialogue": [
       "What would remind us of this day?",
@@ -1203,7 +1203,7 @@
     "kind": "place",
     "description": "A lively, international district with a variety of restaurants, cafes and shops.",
     "tip": "Keep to comfortable streets and choose nearby warm indoor places. Check return transit with your map app.",
-    "source": "https://english.visitseoul.net/yongsan%26yeouido-area/Itaewon_/2077",
+    "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=111543",
     "comic": "hannam-4",
     "dialogue": [
       "Lots of different languages here.",
@@ -1342,7 +1342,7 @@
     "kind": "place",
     "description": "A large indoor mall beside Seokchon Lake, with fashion, beauty, cafes and gifts.",
     "tip": "Check the store directory and avoid long queues. Enjoy free public mall spaces without paying for an attraction.",
-    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=249802",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=264&menuSn=929&vcontsId=249802",
     "comic": "jamsil-2",
     "dialogue": [
       "Let's explore the mall.",
@@ -1370,7 +1370,7 @@
     "kind": "place",
     "description": "A popular city lake with walking and jogging paths and excellent tower views.",
     "tip": "Choose a short loop if cold or recovering; avoid icy lakeside stairs. Stay away from the water edge.",
-    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=83866",
+    "source": "https://english.visitseoul.net/attractions/Seokchon-Lake-Park/ENP001136",
     "comic": "jamsil-3",
     "dialogue": [
       "The tower reflects in the lake.",
@@ -1392,7 +1392,7 @@
     "kind": "place",
     "description": "The Lotte World Tower observatory is an optional paid experience, with views and tower-themed souvenirs.",
     "tip": "Check current weather visibility, prices and tickets before going. Enjoy the skyline from the lake if the observatory is not appealing.",
-    "source": "https://english.visitseoul.net/jamsilarea/SeoulSky/ENPowtoyc",
+    "source": "https://english.visitseoul.net/attractions/SeoulSky_/44181",
     "comic": "jamsil-4",
     "dialogue": [
       "Look at the tall tower!",
@@ -1445,7 +1445,7 @@
     "kind": "shopping",
     "description": "Look for a Seoul Sky souvenir, postcard or travel item; Songpa Tourist Information Center also offers local souvenirs.",
     "tip": "Confirm stock and access; the observatory souvenir collection may require a ticket.",
-    "source": "https://english.visitseoul.net/jamsilarea/SeokchonLakeScenery/ENN033228",
+    "source": "https://english.visitseoul.net/attractions/Songpa-Tourist-Information-Center/ENP027193",
     "comic": "jamsil-4",
     "dialogue": [
       "What would remind us of this day?",

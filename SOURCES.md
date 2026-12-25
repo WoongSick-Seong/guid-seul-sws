@@ -27,3 +27,8 @@ Each place and venue in data/content.json and data/venues.json has a direct guid
 - assets/photo-cheonggye.jpg, Wikimedia Commons, kallerna, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Cheonggyecheon_Seoul_1.jpg
 - Both photos are unchanged web-size images licensed CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/
 - All illustrations and avatars are original AI-generated fictional travel art made for this guide, not a photograph or a guarantee of exact architecture, signs or event appearances. Story text is authored separately. No actual couple photo or identifying name/account has been included.
+
+## v2.0.2 link and phrase maintenance
+- Replaced the unavailable Seoul City transport URL with https://english.seoul.go.kr/service/movement/public-transportation/ and the English subway/transport-card guides.
+- Rechecked guide and venue source pages and replaced known redirected/unavailable or less specific pages with verified alternatives where available. External providers can still change pages or block automated crawlers.
+- Quick translation: local saved English/Korean phrases; other sentences open Google Translate's web page only on user action. ChatGPT remains the conversation option. No translation API key, no promise of arbitrary offline translation.

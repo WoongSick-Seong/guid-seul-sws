@@ -10,3 +10,9 @@ a{color:var(--green);text-decoration:none}button,input,select{font:inherit}butto
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto!important}#ambient{display:none}}body.reduce-motion *,body.reduce-motion *:before,body.reduce-motion *:after{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto!important}body.reduce-motion #ambient{display:none}
 .theme-card summary .progress{margin:8px 0 0;height:60px}.theme-card summary .progress .progress-count{font-size:.73rem}.theme-card summary .sum-text{width:100%}
 .theme-progress-sticky{position:sticky;top:var(--header-h);z-index:12;padding:4px 8px;margin-bottom:12px;background:#fcf4e7f3;backdrop-filter:blur(10px);box-shadow:0 3px 9px #3e301a1b}.theme-progress-sticky>.progress{margin:0}.theme-progress-sticky .progress.large{height:78px}
+
+/* Quick phrase translation — v2.0.2 */
+.recognition-lang{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:10px 0;font-size:.88rem;font-weight:650}
+.recognition-lang select{max-width:100%;background:#fffdf9;border:1px solid var(--border);border-radius:8px;color:#233f34;padding:8px;font:inherit}
+.translation-result{margin-top:12px;padding:12px;background:#f0ead7;border:1px solid #d9c6a8;border-radius:9px;overflow-wrap:anywhere}
+.translation-result p{margin:3px 0 8px}.translated-label{color:#52604b;font-size:.78rem;font-weight:700}.translation-result .translated-text{font-size:1.35rem;line-height:1.4;font-weight:650;color:#233f34}

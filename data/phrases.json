@@ -313,5 +313,141 @@
     "en": "Please call 119.",
     "ko": "119에 전화해 주세요.",
     "roman": "il-il-gu-e jeonhwahae juseyo"
+  },
+  {
+    "category": "Basics",
+    "en": "Nice to meet you.",
+    "ko": "만나서 반갑습니다.",
+    "roman": "mannaseo bangapseumnida",
+    "id": "p45",
+    "aliasesEn": [
+      "Nice meeting you",
+      "Pleased to meet you"
+    ],
+    "aliasesKo": [
+      "만나서 반가워요",
+      "반갑습니다",
+      "반가워요"
+    ]
+  },
+  {
+    "category": "Basics",
+    "en": "How are you?",
+    "ko": "잘 지내세요?",
+    "roman": "jal jinaeseyo",
+    "id": "p46",
+    "aliasesEn": [
+      "How are you doing"
+    ],
+    "aliasesKo": [
+      "잘 지내요",
+      "어떻게 지내세요"
+    ]
+  },
+  {
+    "category": "Basics",
+    "en": "I'm sorry.",
+    "ko": "죄송합니다.",
+    "roman": "joesonghamnida",
+    "id": "p47",
+    "aliasesEn": [
+      "Sorry",
+      "I am sorry"
+    ],
+    "aliasesKo": [
+      "미안합니다",
+      "미안해요",
+      "죄송해요"
+    ]
+  },
+  {
+    "category": "Basics",
+    "en": "It's okay.",
+    "ko": "괜찮아요.",
+    "roman": "gwaenchanayo",
+    "id": "p48",
+    "aliasesEn": [
+      "It is okay",
+      "Okay",
+      "No problem"
+    ],
+    "aliasesKo": [
+      "괜찮습니다"
+    ]
+  },
+  {
+    "category": "Basics",
+    "en": "Yes.",
+    "ko": "네.",
+    "roman": "ne",
+    "id": "p49",
+    "aliasesEn": [
+      "Yeah",
+      "Yep"
+    ],
+    "aliasesKo": [
+      "예"
+    ]
+  },
+  {
+    "category": "Basics",
+    "en": "No.",
+    "ko": "아니요.",
+    "roman": "aniyo",
+    "id": "p50",
+    "aliasesKo": [
+      "아니오"
+    ]
+  },
+  {
+    "category": "Basics",
+    "en": "I don't understand.",
+    "ko": "잘 모르겠어요.",
+    "roman": "jal moreugesseoyo",
+    "id": "p51",
+    "aliasesEn": [
+      "I do not understand",
+      "I don’t know"
+    ],
+    "aliasesKo": [
+      "모르겠어요",
+      "이해하지 못했어요"
+    ]
+  },
+  {
+    "category": "Basics",
+    "en": "Could you say that again?",
+    "ko": "다시 말씀해 주세요.",
+    "roman": "dasi malsseumhae juseyo",
+    "id": "p52",
+    "aliasesEn": [
+      "Please say that again",
+      "Could you repeat that"
+    ],
+    "aliasesKo": [
+      "다시 말해 주세요"
+    ]
+  },
+  {
+    "category": "Basics",
+    "en": "Have a nice day.",
+    "ko": "좋은 하루 보내세요.",
+    "roman": "joeun haru bonaeseyo",
+    "id": "p53"
+  },
+  {
+    "category": "Basics",
+    "en": "See you again.",
+    "ko": "또 만나요.",
+    "roman": "tto mannayo",
+    "id": "p54",
+    "aliasesEn": [
+      "See you later",
+      "See you"
+    ],
+    "aliasesKo": [
+      "또 봐요",
+      "다음에 봐요"
+    ]
   }
 ]

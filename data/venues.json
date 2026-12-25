@@ -60,7 +60,7 @@
     "name": "Cafe Onion Seongsu",
     "ko": "어니언 성수",
     "description": "Industrial-style bakery cafe with pastries and coffee.",
-    "source": "https://english.visitseoul.net/eat/Cafe-Onion/ENP020587",
+    "source": "https://english.visitseoul.net/restaurants/Cafe-Onion_/20650",
     "query": "어니언 성수 서울"
   },
   "daelim": {
@@ -84,7 +84,7 @@
     "name": "Yeonnam Toma",
     "ko": "연남토마 연남점",
     "description": "Casual Italian-Japanese fusion, a change from Korean meals.",
-    "source": "https://world.nol.com/pois/28c741b3-1f61-4255-bc2a-592db8fe9638",
+    "source": "https://world.nol.com/en/content/pois/28c741b3-1f61-4255-bc2a-592db8fe9638",
     "query": "연남토마 연남점 서울"
   },
   "wooirak": {
@@ -108,7 +108,7 @@
     "name": "PLANT Itaewon",
     "ko": "플랜트 이태원",
     "description": "Plant-based bowls, wraps and cake; a comfortable vegan option.",
-    "source": "https://english.visitseoul.net/itaewon/PLANT/ENPwcrlov",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=158975",
     "query": "플랜트 이태원 서울"
   },
   "buzza": {
@@ -124,7 +124,7 @@
     "name": "Terarosa COEX",
     "ko": "테라로사 코엑스점",
     "description": "Coffee break and bakery items at COEX.",
-    "source": "https://m.starfield.co.kr/coexmall/store/about?lang=en",
+    "source": "https://gajaseoul.com/en/store/terarosa_coex",
     "query": "테라로사 코엑스점 서울"
   },
   "place": {
@@ -132,7 +132,7 @@
     "name": "The Place COEX",
     "ko": "더플레이스 코엑스점",
     "description": "Italian-style pasta and pizza; a warm indoor meal.",
-    "source": "https://m.starfield.co.kr/coexmall/store/about?lang=en",
+    "source": "https://www.starfield.co.kr/coexmall/main.do?language=en",
     "query": "더플레이스 코엑스점 서울"
   },
   "bills": {
