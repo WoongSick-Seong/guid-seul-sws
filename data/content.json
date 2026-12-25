@@ -1,0 +1,2206 @@
+{
+  "categories": [
+    {
+      "id": "food",
+      "name": "Food",
+      "subtitle": "Markets, meals & takeout",
+      "icon": "food",
+      "color": "#b85c35",
+      "tint": "#f9eadd"
+    },
+    {
+      "id": "cafe",
+      "name": "Cafés",
+      "subtitle": "Coffee, bagels & bakeries",
+      "icon": "coffee",
+      "color": "#91613e",
+      "tint": "#f2e8d9"
+    },
+    {
+      "id": "sights",
+      "name": "Sightseeing",
+      "subtitle": "Streams, parks & views",
+      "icon": "camera",
+      "color": "#3b795c",
+      "tint": "#e0eddf"
+    },
+    {
+      "id": "activities",
+      "name": "Activities",
+      "subtitle": "Fitness, arts & experiences",
+      "icon": "activity",
+      "color": "#347c84",
+      "tint": "#e0eff0"
+    },
+    {
+      "id": "heritage",
+      "name": "Heritage",
+      "subtitle": "Palaces, history & museums",
+      "icon": "landmark",
+      "color": "#9b7134",
+      "tint": "#f6edda"
+    },
+    {
+      "id": "convenience",
+      "name": "Daily essentials",
+      "subtitle": "Groceries, pharmacy & basics",
+      "icon": "store",
+      "color": "#526d91",
+      "tint": "#e5ecf5"
+    },
+    {
+      "id": "transit",
+      "name": "Transit",
+      "subtitle": "Subway & bus",
+      "icon": "train",
+      "color": "#285ca0",
+      "tint": "#e0eaf8"
+    },
+    {
+      "id": "shopping",
+      "name": "Shopping",
+      "subtitle": "Fashion, crafts & duty-free",
+      "icon": "bag",
+      "color": "#9b5584",
+      "tint": "#f3e5ef"
+    }
+  ],
+  "places": [
+    {
+      "id": "cheonggye",
+      "name": "Cheonggyecheon Stream",
+      "ko": "청계천",
+      "category": "sights",
+      "subcategory": "Parks & walking",
+      "area": "Jongno",
+      "lat": 37.569,
+      "lng": 126.9787,
+      "summary": "A calm walkway beside a city stream, ideal for an unhurried stroll.",
+      "tip": "Start at Cheonggye Plaza, then follow the stream east. Use street-level paths if stairs are difficult; access may close in heavy rain.",
+      "source": "https://english.visitseoul.net/walking-tour/Cheonggyecheon-1_/636",
+      "price": "Free",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app.",
+      "photo": {
+        "file": "Cheonggyecheon Seoul 1.jpg",
+        "credit": "kallerna",
+        "license": "CC BY-SA 4.0",
+        "local": "photo-cheonggye.jpg"
+      },
+      "phrase": "청계천 입구가 어디예요?"
+    },
+    {
+      "id": "gwangjang",
+      "name": "Gwangjang Market",
+      "ko": "광장시장",
+      "category": "food",
+      "subcategory": "Traditional markets",
+      "area": "Jongno",
+      "lat": 37.5705,
+      "lng": 126.9998,
+      "summary": "A lively market for mung-bean pancakes, mini gimbap and Korean side dishes.",
+      "tip": "Try freshly cooked bindaetteok or pack gimbap for later. Ask about ingredients; stalls differ in hours and payment methods.",
+      "source": "https://english.visitseoul.net/editorspicks/HiddenTraditions_/32678",
+      "price": "Budget varies by stall",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app.",
+      "photo": {
+        "file": "Gwangjang Market, Seoul 01.jpg",
+        "credit": "Bgag",
+        "license": "CC0 1.0",
+        "local": "photo-gwangjang.jpg"
+      },
+      "phrase": "포장해 주세요.",
+      "address": "서울 종로구 창경궁로 88"
+    },
+    {
+      "id": "gyeongbok",
+      "name": "Gyeongbokgung Palace",
+      "ko": "경복궁",
+      "category": "heritage",
+      "subcategory": "Palaces",
+      "area": "Gwanghwamun",
+      "lat": 37.5796,
+      "lng": 126.977,
+      "summary": "Discover the grand royal palace and its courtyards.",
+      "tip": "Check opening days, ticket rules and special admissions before leaving. There are long outdoor paths.",
+      "source": "https://english.visitseoul.net/AboutSeoul",
+      "price": "Admission may apply",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app.",
+      "photo": {
+        "file": "Front view of the Imperial Throne Hall Geunjeongjeon at Gyeongbokgung Palace with blue sky in Seoul.jpg",
+        "credit": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "local": "photo-gyeongbok.jpg"
+      },
+      "phrase": "입장권 두 장 주세요."
+    },
+    {
+      "id": "tongin",
+      "name": "Tongin Market",
+      "ko": "통인시장",
+      "category": "food",
+      "subcategory": "Traditional markets",
+      "area": "Seochon",
+      "lat": 37.5807,
+      "lng": 126.97,
+      "summary": "A neighbourhood market with Korean side dishes and lunchbox options.",
+      "tip": "Look for stir-fried rice cakes and banchan. The token lunchbox programme may have separate opening times.",
+      "source": "https://english.visitseoul.net/shopping/Tongin-Market_/282",
+      "price": "Budget varies by stall",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app.",
+      "phrase": "포장할 수 있어요?",
+      "address": "서울 종로구 자하문로15길 18"
+    },
+    {
+      "id": "namdaemun",
+      "name": "Namdaemun Market",
+      "ko": "남대문시장",
+      "category": "food",
+      "subcategory": "Traditional markets",
+      "area": "City Hall",
+      "lat": 37.5592,
+      "lng": 126.9777,
+      "summary": "Browse snacks, street food, clothing and household goods.",
+      "tip": "Try hotteok or kalguksu; each alley and stall has different hours.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "mangwon",
+      "name": "Mangwon Market",
+      "ko": "망원시장",
+      "category": "food",
+      "subcategory": "Traditional markets",
+      "area": "Mangwon",
+      "lat": 37.556,
+      "lng": 126.9052,
+      "summary": "Neighbourhood market for produce, snacks and takeaway.",
+      "tip": "Buy dakgangjeong, fruit or side dishes, then take them home or enjoy a walk near the Han River.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "noryangjin",
+      "name": "Noryangjin Fisheries Wholesale Market",
+      "ko": "노량진수산시장",
+      "category": "food",
+      "subcategory": "Seafood",
+      "area": "Noryangjin",
+      "lat": 37.5145,
+      "lng": 126.9385,
+      "summary": "Large seafood market with fish and shellfish vendors.",
+      "tip": "Ask about total price, weight and any separate preparation or restaurant fees before ordering.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Ask for a total price",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "euljiro-food",
+      "name": "Euljiro Food Alleys",
+      "ko": "을지로 골목",
+      "category": "food",
+      "subcategory": "Local restaurants",
+      "area": "Euljiro",
+      "lat": 37.566,
+      "lng": 126.991,
+      "summary": "Small eateries, noodle shops and Korean pub-style food in old streets.",
+      "tip": "Look for a menu outside; this is a district reference point, not a specific restaurant.",
+      "source": "https://english.visitseoul.net/AboutSeoul",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "ikseon",
+      "name": "Ikseon-dong Hanok Street",
+      "ko": "익선동 한옥거리",
+      "category": "cafe",
+      "subcategory": "Hanok cafés",
+      "area": "Jongno",
+      "lat": 37.5728,
+      "lng": 126.9899,
+      "summary": "Tiny lanes with hanok cafés, bakeries and independent shops.",
+      "tip": "Walk the lanes and pick a café with space to sit. Queues vary; swap to a quieter spot if needed.",
+      "source": "https://english.visitseoul.net/editorspicks/2026-seoulnight/ENN3bjkpz",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "bagel-anguk",
+      "name": "London Bagel Museum Anguk",
+      "ko": "런던베이글뮤지엄 안국점",
+      "category": "cafe",
+      "subcategory": "Bagels & bakeries",
+      "area": "Anguk",
+      "lat": 37.579,
+      "lng": 126.9871,
+      "summary": "Popular bagel bakery known for sandwiches and flavoured bagels.",
+      "tip": "Ask for takeaway and check the waiting system. A weekday morning may be quieter.",
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=191147",
+      "price": "Menu prices vary",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app.",
+      "phrase": "베이글 포장해 주세요.",
+      "address": "서울 종로구 북촌로4길 20"
+    },
+    {
+      "id": "onion",
+      "name": "Cafe Onion Anguk",
+      "ko": "어니언 안국",
+      "category": "cafe",
+      "subcategory": "Hanok cafés",
+      "area": "Anguk",
+      "lat": 37.5775,
+      "lng": 126.9867,
+      "summary": "A bakery café in a hanok-inspired setting.",
+      "tip": "Try Korean-style sweet and savoury breads. Check hours and queues before visiting.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "seochon",
+      "name": "Seochon",
+      "ko": "서촌",
+      "category": "cafe",
+      "subcategory": "Neighbourhood cafés",
+      "area": "Seochon",
+      "lat": 37.5793,
+      "lng": 126.9702,
+      "summary": "Small bakeries, cafés and independent shops near the palace.",
+      "tip": "Explore side streets at your own pace; this pin is an area, not one café.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "samcheong",
+      "name": "Samcheong-dong",
+      "ko": "삼청동",
+      "category": "cafe",
+      "subcategory": "Neighbourhood cafés",
+      "area": "Anguk",
+      "lat": 37.5834,
+      "lng": 126.9818,
+      "summary": "A hillside neighbourhood of cafés and galleries.",
+      "tip": "Some streets are steep; choose flat routes when tired.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "seongsu-cafe",
+      "name": "Seongsu Café Streets",
+      "ko": "성수동 카페거리",
+      "category": "cafe",
+      "subcategory": "Coffee & bakeries",
+      "area": "Seongsu",
+      "lat": 37.5448,
+      "lng": 127.0559,
+      "summary": "Converted industrial spaces, coffee shops and independent food brands.",
+      "tip": "Browse at your own pace. Pop-ups and store locations can change.",
+      "source": "https://english.visitseoul.net/AboutSeoul",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "tapgol",
+      "name": "Tapgol Park",
+      "ko": "탑골공원",
+      "category": "sights",
+      "subcategory": "Parks & walking",
+      "area": "Jongno",
+      "lat": 37.5712,
+      "lng": 126.9881,
+      "summary": "A small historic park near Jongno and Insa-dong.",
+      "tip": "A quiet stop while exploring the nearby streets. Observe posted access hours.",
+      "source": "https://jongno.go.kr/English.do?menuId=6016&menuNo=6016",
+      "price": "Free",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "gwanghwamun",
+      "name": "Gwanghwamun Square",
+      "ko": "광화문광장",
+      "category": "sights",
+      "subcategory": "Parks & walking",
+      "area": "Gwanghwamun",
+      "lat": 37.5729,
+      "lng": 126.9768,
+      "summary": "Broad city square close to the palace and public landmarks.",
+      "tip": "Enjoy the open space; nearby pedestrian crossings connect the area to Cheonggyecheon.",
+      "source": "https://english.visitseoul.net/AboutSeoul",
+      "price": "Free",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "namsan",
+      "name": "Namsan Park / N Seoul Tower area",
+      "ko": "남산공원 / N서울타워",
+      "category": "sights",
+      "subcategory": "Views & walking",
+      "area": "Namsan",
+      "lat": 37.5513,
+      "lng": 126.9882,
+      "summary": "Hilltop views of Seoul and forested walking routes.",
+      "tip": "Expect hills and stairs. Check shuttle, cable car, and tower hours separately.",
+      "source": "https://english.visitseoul.net/AboutSeoul",
+      "price": "Park free; some attractions paid",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "seoulforest",
+      "name": "Seoul Forest",
+      "ko": "서울숲",
+      "category": "sights",
+      "subcategory": "Parks & walking",
+      "area": "Seongsu",
+      "lat": 37.5444,
+      "lng": 127.0375,
+      "summary": "Large urban green space for walking, running and relaxing.",
+      "tip": "Combine a relaxed walk with cafés near Seongsu. Some facilities have separate hours.",
+      "source": "https://english.visitseoul.net/AboutSeoul",
+      "price": "Park free",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "yeouido",
+      "name": "Yeouido Hangang Park",
+      "ko": "여의도한강공원",
+      "category": "sights",
+      "subcategory": "Riverside parks",
+      "area": "Yeouido",
+      "lat": 37.5278,
+      "lng": 126.9335,
+      "summary": "Han River open spaces for a walk, bike ride or picnic.",
+      "tip": "Check wind, weather and riverside closures; pick up snacks before heading out.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Park free",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "banpo",
+      "name": "Banpo Hangang Park",
+      "ko": "반포한강공원",
+      "category": "sights",
+      "subcategory": "Riverside parks",
+      "area": "Banpo",
+      "lat": 37.5118,
+      "lng": 126.9952,
+      "summary": "Riverside paths and views towards the city skyline.",
+      "tip": "Check seasonal fountain schedules and weather if planning an evening visit.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Park free",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "ddp",
+      "name": "Dongdaemun Design Plaza",
+      "ko": "동대문디자인플라자",
+      "category": "activities",
+      "subcategory": "Design & exhibitions",
+      "area": "Dongdaemun",
+      "lat": 37.5665,
+      "lng": 127.0092,
+      "summary": "Futuristic architecture, design exhibitions and fashion-related events.",
+      "tip": "Browse the free outdoor spaces; exhibition tickets and dates vary.",
+      "source": "https://english.visitseoul.net/AboutSeoul",
+      "price": "Outdoor areas free; exhibits vary",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "craft",
+      "name": "Ssamziegil",
+      "ko": "쌈지길",
+      "category": "activities",
+      "subcategory": "Craft workshops",
+      "area": "Insa-dong",
+      "lat": 37.5743,
+      "lng": 126.9847,
+      "summary": "Traditional and modern craft shops, souvenirs and workshops.",
+      "tip": "Ask about same-day workshops in pottery, leather or mother-of-pearl. Prices vary.",
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=44678",
+      "price": "Entry free; workshops paid",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app.",
+      "phrase": "체험할 수 있어요?",
+      "address": "서울 종로구 인사동길 44"
+    },
+    {
+      "id": "mmca",
+      "name": "National Museum of Modern and Contemporary Art, Seoul",
+      "ko": "국립현대미술관 서울",
+      "category": "activities",
+      "subcategory": "Art & exhibitions",
+      "area": "Samcheong",
+      "lat": 37.5789,
+      "lng": 126.9804,
+      "summary": "Modern art exhibitions in the historic palace area.",
+      "tip": "Check the current exhibitions, reservations and ticket rules before visiting.",
+      "source": "https://www.mmca.go.kr/eng/",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "hongdae",
+      "name": "Hongdae Street",
+      "ko": "홍대거리",
+      "category": "activities",
+      "subcategory": "Music & entertainment",
+      "area": "Hongdae",
+      "lat": 37.555,
+      "lng": 126.9238,
+      "summary": "Youth culture, cafés, music and street shopping.",
+      "tip": "Check events separately; weekends can be crowded.",
+      "source": "https://english.visitseoul.net/AboutSeoul",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "olympic",
+      "name": "Olympic Park",
+      "ko": "올림픽공원",
+      "category": "activities",
+      "subcategory": "Fitness & outdoor",
+      "area": "Songpa",
+      "lat": 37.5209,
+      "lng": 127.121,
+      "summary": "Large park with walking paths and open areas.",
+      "tip": "Pick a route suitable for your energy level. Park entrances are spread out.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Park free",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "changdeok",
+      "name": "Changdeokgung Palace",
+      "ko": "창덕궁",
+      "category": "heritage",
+      "subcategory": "Palaces",
+      "area": "Anguk",
+      "lat": 37.5794,
+      "lng": 126.991,
+      "summary": "Historic palace complex with landscaped grounds.",
+      "tip": "Some garden visits may have separate entry restrictions or reservations.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Admission may apply",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "jongmyo",
+      "name": "Jongmyo Shrine",
+      "ko": "종묘",
+      "category": "heritage",
+      "subcategory": "Historic sites",
+      "area": "Jongno",
+      "lat": 37.5744,
+      "lng": 126.9941,
+      "summary": "A historic royal ancestral shrine.",
+      "tip": "Verify entry times and guided-visit arrangements before going.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Admission may apply",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "bukchon",
+      "name": "Bukchon Hanok Village",
+      "ko": "북촌한옥마을",
+      "category": "heritage",
+      "subcategory": "Historic neighbourhoods",
+      "area": "Anguk",
+      "lat": 37.582,
+      "lng": 126.9847,
+      "summary": "Traditional residential lanes with historic Korean architecture.",
+      "tip": "Respect residents, keep voices down and obey posted visitor-hour restrictions. Slopes can be steep.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "jogyesa",
+      "name": "Jogyesa Temple",
+      "ko": "조계사",
+      "category": "heritage",
+      "subcategory": "Temples",
+      "area": "Jongno",
+      "lat": 37.5738,
+      "lng": 126.9825,
+      "summary": "A Buddhist temple in central Seoul near Insa-dong.",
+      "tip": "Be quiet and respectful, and follow signs for areas open to visitors.",
+      "source": "https://jongno.go.kr/English.do?menuId=6016&menuNo=6016",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "national",
+      "name": "National Museum of Korea",
+      "ko": "국립중앙박물관",
+      "category": "heritage",
+      "subcategory": "Museums",
+      "area": "Yongsan",
+      "lat": 37.5239,
+      "lng": 126.9804,
+      "summary": "Explore Korean history, objects and art indoors.",
+      "tip": "Check permanent gallery and special exhibition hours.",
+      "source": "https://www.museum.go.kr/ENG/main/index.do",
+      "price": "Many permanent galleries free",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "deoksu",
+      "name": "Deoksugung Palace",
+      "ko": "덕수궁",
+      "category": "heritage",
+      "subcategory": "Palaces",
+      "area": "City Hall",
+      "lat": 37.5658,
+      "lng": 126.9751,
+      "summary": "A palace beside City Hall and the stonewall walking street.",
+      "tip": "Combine with a relaxed city walk and nearby cafés.",
+      "source": "https://english.visitseoul.net/AboutSeoul",
+      "price": "Admission may apply",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "lotte-mart",
+      "name": "Lotte Mart Zettaplex Seoul Station",
+      "ko": "롯데마트 제타플렉스 서울역점",
+      "category": "convenience",
+      "subcategory": "Groceries",
+      "area": "Seoul Station",
+      "lat": 37.555,
+      "lng": 126.9696,
+      "summary": "Large supermarket for fresh produce, Korean snacks and groceries.",
+      "tip": "Pick up fruit, rice, yogurt, eggs or ready-made meals. Check store closing days.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "emart",
+      "name": "E-Mart Yongsan",
+      "ko": "이마트 용산점",
+      "category": "convenience",
+      "subcategory": "Groceries",
+      "area": "Yongsan",
+      "lat": 37.5298,
+      "lng": 126.9647,
+      "summary": "Large grocery and household shopping option by Yongsan Station.",
+      "tip": "Check the exact branch and closing days in your map app.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "lotte-dept",
+      "name": "Lotte Department Store Main",
+      "ko": "롯데백화점 본점",
+      "category": "shopping",
+      "subcategory": "Department stores",
+      "area": "Myeongdong",
+      "lat": 37.5648,
+      "lng": 126.9817,
+      "summary": "Department store with fashion, beauty and basement food options.",
+      "tip": "Look for the food hall for prepared foods, pastries and small gifts.",
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=263&menuSn=929&vcontsId=248785",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "lotte-duty",
+      "name": "Lotte Duty Free Main",
+      "ko": "롯데면세점 명동본점",
+      "category": "shopping",
+      "subcategory": "Duty-free",
+      "area": "Myeongdong",
+      "lat": 37.5652,
+      "lng": 126.9816,
+      "summary": "Downtown duty-free shopping inside the Lotte complex.",
+      "tip": "Bring a passport and check departure eligibility, pick-up and purchase rules.",
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=263&menuSn=929&vcontsId=248785",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "shinsegae",
+      "name": "Shinsegae Department Store Main",
+      "ko": "신세계백화점 본점",
+      "category": "shopping",
+      "subcategory": "Department stores",
+      "area": "Myeongdong",
+      "lat": 37.5609,
+      "lng": 126.9814,
+      "summary": "Fashion, beauty and a department-store food hall.",
+      "tip": "Check the store's current floor directory and hours.",
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=263&menuSn=929&vcontsId=248785",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "daiso",
+      "name": "Daiso Myeongdong Station",
+      "ko": "다이소 명동역점",
+      "category": "shopping",
+      "subcategory": "Daiso & household",
+      "area": "Myeongdong",
+      "lat": 37.5609,
+      "lng": 126.9852,
+      "summary": "Affordable everyday goods, kitchen items, stationery and travel essentials.",
+      "tip": "Check product labels and floor guide. Not every branch has the same stock.",
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=120&menuSn=929&vcontsId=251858",
+      "price": "Many items ₩1,000–3,000 (Visit Korea example; prices vary)",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app.",
+      "phrase": "이거 어디에 있어요?",
+      "address": "서울 중구 퇴계로 134-1"
+    },
+    {
+      "id": "olive",
+      "name": "Olive Young Myeongdong Global Town",
+      "ko": "올리브영 명동타운",
+      "category": "shopping",
+      "subcategory": "Beauty & skincare",
+      "area": "Myeongdong",
+      "lat": 37.5637,
+      "lng": 126.9851,
+      "summary": "Korean beauty, skincare and personal care products.",
+      "tip": "Ask staff for English assistance and check tax refund eligibility.",
+      "source": "https://myeongdongtown.oliveyoung.com/",
+      "price": "Product prices vary",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app.",
+      "phrase": "영어로 설명해 주실 수 있어요?",
+      "address": "서울 중구 명동길 53"
+    },
+    {
+      "id": "insa",
+      "name": "Insa-dong",
+      "ko": "인사동",
+      "category": "shopping",
+      "subcategory": "Crafts & souvenirs",
+      "area": "Jongno",
+      "lat": 37.5739,
+      "lng": 126.9855,
+      "summary": "Traditional tea, art, crafts, ceramics and small gift shops.",
+      "tip": "Browse locally made pieces and compare prices before purchasing.",
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=&vcontsId=87748",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "myeongdong",
+      "name": "Myeongdong Shopping Streets",
+      "ko": "명동거리",
+      "category": "shopping",
+      "subcategory": "Fashion & beauty",
+      "area": "Myeongdong",
+      "lat": 37.5634,
+      "lng": 126.985,
+      "summary": "Street fashion, cosmetics, department stores and snacks.",
+      "tip": "Try on clothing before buying; sizes and return policies differ.",
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=263&menuSn=929&vcontsId=248785",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "seongsu",
+      "name": "Seongsu Fashion & Pop-ups",
+      "ko": "성수동",
+      "category": "shopping",
+      "subcategory": "Fashion & design",
+      "area": "Seongsu",
+      "lat": 37.5446,
+      "lng": 127.0562,
+      "summary": "Independent fashion, concept stores and seasonal pop-up shops.",
+      "tip": "Check current pop-up details in maps or social channels; this is an area.",
+      "source": "https://english.visitseoul.net/AboutSeoul",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "hannam",
+      "name": "Hannam-dong",
+      "ko": "한남동",
+      "category": "shopping",
+      "subcategory": "Fashion & boutiques",
+      "area": "Hannam",
+      "lat": 37.5344,
+      "lng": 127.0006,
+      "summary": "Designer boutiques, concept stores and stylish cafés.",
+      "tip": "Explore the streets at your own pace. Some streets are steep.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "hyundai",
+      "name": "The Hyundai Seoul",
+      "ko": "더현대 서울",
+      "category": "shopping",
+      "subcategory": "Department stores",
+      "area": "Yeouido",
+      "lat": 37.5259,
+      "lng": 126.9284,
+      "summary": "Large modern shopping centre with fashion, food and indoor spaces.",
+      "tip": "A comfortable indoor option in bad weather. Check pop-up and dining queues.",
+      "source": "https://english.visitseoul.net/",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "coex",
+      "name": "Starfield COEX Mall",
+      "ko": "스타필드 코엑스몰",
+      "category": "shopping",
+      "subcategory": "Malls",
+      "area": "Gangnam",
+      "lat": 37.5114,
+      "lng": 127.0596,
+      "summary": "Large indoor mall with fashion, restaurants and the library space.",
+      "tip": "Follow signs for the correct subway exit and verify store hours.",
+      "source": "https://english.visitseoul.net/AboutSeoul",
+      "price": "Varies; check before visiting",
+      "coordinateNote": "Approximate reference point; confirm the exact entrance in your map app."
+    },
+    {
+      "id": "station-jonggak",
+      "name": "Jonggak Station",
+      "ko": "종각역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Jonggak",
+      "lat": 37.570161,
+      "lng": 126.982923,
+      "summary": "Lines: Line 1",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 1",
+      "official": true
+    },
+    {
+      "id": "station-jongno3",
+      "name": "Jongno 3(sam)-ga Station",
+      "ko": "종로3가역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Jongno 3(sam)-ga",
+      "lat": 37.571605,
+      "lng": 126.991791,
+      "summary": "Lines: Line 3 · Line 5 · Line 1",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 3 · Line 5 · Line 1",
+      "official": true
+    },
+    {
+      "id": "station-anguk",
+      "name": "Anguk Station",
+      "ko": "안국역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Anguk",
+      "lat": 37.576477,
+      "lng": 126.985443,
+      "summary": "Lines: Line 3",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 3",
+      "official": true
+    },
+    {
+      "id": "station-gwanghwamun-st",
+      "name": "Gwanghwamun Station",
+      "ko": "광화문역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Gwanghwamun",
+      "lat": 37.571525,
+      "lng": 126.97717,
+      "summary": "Lines: Line 5",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 5",
+      "official": true
+    },
+    {
+      "id": "station-euljiro1",
+      "name": "Euljiro 1(il)-ga Station",
+      "ko": "을지로입구역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Euljiro 1(il)-ga",
+      "lat": 37.566014,
+      "lng": 126.982618,
+      "summary": "Lines: Line 2",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 2",
+      "official": true
+    },
+    {
+      "id": "station-euljiro3",
+      "name": "Euljiro 3(sam)-ga Station",
+      "ko": "을지로3가역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Euljiro 3(sam)-ga",
+      "lat": 37.566672,
+      "lng": 126.992548,
+      "summary": "Lines: Line 3 · Line 2",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 3 · Line 2",
+      "official": true
+    },
+    {
+      "id": "station-euljiro4",
+      "name": "Euljiro 4(sa)-ga Station",
+      "ko": "을지로4가역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Euljiro 4(sa)-ga",
+      "lat": 37.566595,
+      "lng": 126.997817,
+      "summary": "Lines: Line 2 · Line 5",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 2 · Line 5",
+      "official": true
+    },
+    {
+      "id": "station-cityhall",
+      "name": "City Hall Station",
+      "ko": "시청역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "City Hall",
+      "lat": 37.565715,
+      "lng": 126.977088,
+      "summary": "Lines: Line 1 · Line 2",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 1 · Line 2",
+      "official": true
+    },
+    {
+      "id": "station-jongno5",
+      "name": "Jongno 5(o)-ga Station",
+      "ko": "종로5가역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Jongno 5(o)-ga",
+      "lat": 37.570926,
+      "lng": 127.001849,
+      "summary": "Lines: Line 1",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 1",
+      "official": true
+    },
+    {
+      "id": "station-gyeongbok-st",
+      "name": "Gyeongbokgung Station",
+      "ko": "경복궁역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Gyeongbokgung",
+      "lat": 37.575762,
+      "lng": 126.97353,
+      "summary": "Lines: Line 3",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 3",
+      "official": true
+    },
+    {
+      "id": "station-seoul-st",
+      "name": "Seoul Station",
+      "ko": "서울역역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Seoul Station",
+      "lat": 37.553247,
+      "lng": 126.969769,
+      "summary": "Lines: AREX · Gyeongui–Jungang · Line 1 (Gyeongbu) · Line 4 · Line 1",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "AREX · Gyeongui–Jungang · Line 1 (Gyeongbu) · Line 4 · Line 1",
+      "official": true
+    },
+    {
+      "id": "station-myeongdong-st",
+      "name": "Myeongdong Station",
+      "ko": "명동역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Myeongdong",
+      "lat": 37.560989,
+      "lng": 126.986325,
+      "summary": "Lines: Line 4",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 4",
+      "official": true
+    },
+    {
+      "id": "station-chungmuro",
+      "name": "Chungmuro Station",
+      "ko": "충무로역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Chungmuro",
+      "lat": 37.561207,
+      "lng": 126.99408,
+      "summary": "Lines: Line 4 · Line 3",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 4 · Line 3",
+      "official": true
+    },
+    {
+      "id": "station-dongdaemun",
+      "name": "Dongdaemun Station",
+      "ko": "동대문역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Dongdaemun",
+      "lat": 37.57093,
+      "lng": 127.009287,
+      "summary": "Lines: Line 4 · Line 1",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 4 · Line 1",
+      "official": true
+    },
+    {
+      "id": "station-ddp-st",
+      "name": "Dongdaemun History & Culture Park Station",
+      "ko": "동대문역사문화공원역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Dongdaemun History & Culture Park",
+      "lat": 37.565133,
+      "lng": 127.007885,
+      "summary": "Lines: Line 4 · Line 5 · Line 2",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 4 · Line 5 · Line 2",
+      "official": true
+    },
+    {
+      "id": "station-sinseol",
+      "name": "Sinseol-dong Station",
+      "ko": "신설동역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Sinseol-dong",
+      "lat": 37.574747,
+      "lng": 127.024932,
+      "summary": "Lines: Line 2 · Ui–Sinseol · Line 1",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 2 · Ui–Sinseol · Line 1",
+      "official": true
+    },
+    {
+      "id": "station-jegi",
+      "name": "Jegi-dong Station",
+      "ko": "제기동역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Jegi-dong",
+      "lat": 37.578103,
+      "lng": 127.034893,
+      "summary": "Lines: Line 1",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 1",
+      "official": true
+    },
+    {
+      "id": "station-hyehwa",
+      "name": "Hyehwa Station",
+      "ko": "혜화역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Hyehwa",
+      "lat": 37.582336,
+      "lng": 127.001844,
+      "summary": "Lines: Line 4",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 4",
+      "official": true
+    },
+    {
+      "id": "station-seongsu-st",
+      "name": "Seongsu Station",
+      "ko": "성수역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Seongsu",
+      "lat": 37.544581,
+      "lng": 127.055961,
+      "summary": "Lines: Line 2",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 2",
+      "official": true
+    },
+    {
+      "id": "station-seoulforest-st",
+      "name": "Seoul Forest Station",
+      "ko": "서울숲역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Seoul Forest",
+      "lat": 37.543617,
+      "lng": 127.044707,
+      "summary": "Lines: Suin–Bundang",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Suin–Bundang",
+      "official": true
+    },
+    {
+      "id": "station-hongik",
+      "name": "Hongik Univ. Station",
+      "ko": "홍대입구역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Hongik Univ.",
+      "lat": 37.55679,
+      "lng": 126.923708,
+      "summary": "Lines: Line 2 · Gyeongui–Jungang · AREX",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 2 · Gyeongui–Jungang · AREX",
+      "official": true
+    },
+    {
+      "id": "station-mangwon-st",
+      "name": "Mangwon Station",
+      "ko": "망원역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Mangwon",
+      "lat": 37.556094,
+      "lng": 126.910052,
+      "summary": "Lines: Line 6",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 6",
+      "official": true
+    },
+    {
+      "id": "station-yongsan",
+      "name": "Yongsan Station",
+      "ko": "용산역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Yongsan",
+      "lat": 37.529849,
+      "lng": 126.964561,
+      "summary": "Lines: Line 1 (Gyeongbu)",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 1 (Gyeongbu)",
+      "official": true
+    },
+    {
+      "id": "station-yeouido-st",
+      "name": "Yeouido Station",
+      "ko": "여의도역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Yeouido",
+      "lat": 37.52176,
+      "lng": 126.92403,
+      "summary": "Lines: Line 9 · Line 5",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 9 · Line 5",
+      "official": true
+    },
+    {
+      "id": "station-yeouinaru",
+      "name": "Yeouinaru Station",
+      "ko": "여의나루역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Yeouinaru",
+      "lat": 37.527098,
+      "lng": 126.932901,
+      "summary": "Lines: Line 5",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 5",
+      "official": true
+    },
+    {
+      "id": "station-samseong",
+      "name": "Samseong Station",
+      "ko": "삼성역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Samseong",
+      "lat": 37.508844,
+      "lng": 127.06316,
+      "summary": "Lines: Line 2 · GTX (check service)",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 2 · GTX (check service)",
+      "official": true
+    },
+    {
+      "id": "station-noryangjin-st",
+      "name": "Noryangjin Station",
+      "ko": "노량진역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Noryangjin",
+      "lat": 37.513534,
+      "lng": 126.941005,
+      "summary": "Lines: Line 9 · Line 1 (Gyeongbu)",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 9 · Line 1 (Gyeongbu)",
+      "official": true
+    },
+    {
+      "id": "station-gangnam",
+      "name": "Gangnam Station",
+      "ko": "강남역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Gangnam",
+      "lat": 37.496837,
+      "lng": 127.028104,
+      "summary": "Lines: Shinbundang · Line 2",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Shinbundang · Line 2",
+      "official": true
+    },
+    {
+      "id": "station-hannam-st",
+      "name": "Hannam Station",
+      "ko": "한남역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Hannam",
+      "lat": 37.52943,
+      "lng": 127.009169,
+      "summary": "Lines: Line 1 (Gyeongwon)",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 1 (Gyeongwon)",
+      "official": true
+    },
+    {
+      "id": "station-ichon",
+      "name": "Ichon Station",
+      "ko": "이촌역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Ichon",
+      "lat": 37.522295,
+      "lng": 126.974733,
+      "summary": "Lines: Line 4 · Line 1 (Gyeongwon)",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 4 · Line 1 (Gyeongwon)",
+      "official": true
+    },
+    {
+      "id": "station-namyeong",
+      "name": "Namyeong Station",
+      "ko": "남영역",
+      "category": "transit",
+      "subcategory": "Subway",
+      "area": "Namyeong",
+      "lat": 37.541021,
+      "lng": 126.9713,
+      "summary": "Lines: Line 1 (Gyeongbu)",
+      "tip": "Use the station name and line colour, then check the next station/direction on the platform. The pin is a station reference point, not an entrance.",
+      "source": "https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36",
+      "price": "Fare varies by trip",
+      "coordinateNote": "Station reference coordinate from Seoul T Data; not a street entrance. Confirm the exit and live service in your map.",
+      "phrase": "이 역으로 가려면 어느 쪽으로 가야 해요?",
+      "lines": "Line 1 (Gyeongbu)",
+      "official": true
+    }
+  ],
+  "foods": [
+    {
+      "id": "gimbap",
+      "name": "Gimbap",
+      "ko": "김밥",
+      "description": "Rice, vegetables and fillings rolled in seaweed. Great for takeout.",
+      "where": "Gimbap shops, markets, convenience stores",
+      "tip": "Ask whether it contains egg, fish cake or meat.",
+      "phrase": "김밥 한 줄 포장해 주세요.",
+      "photo": {
+        "file": "Gimbap and danmuji.jpg",
+        "credit": "bryan...",
+        "license": "CC BY-SA 2.0",
+        "local": "photo-gimbap.jpg"
+      },
+      "price": "₩3,923 per roll",
+      "priceNote": "Reported Seoul average, September 2026; not a current menu quote.",
+      "priceSource": "https://en.sedaily.com/finance/2026/10/20/seoul-bibimbap-tops-12000-won-for-first-time"
+    },
+    {
+      "id": "bindae",
+      "name": "Bindaetteok",
+      "ko": "빈대떡",
+      "description": "Savory mung bean pancake, pan-fried until crisp.",
+      "where": "Traditional market stalls",
+      "tip": "Often contains pork or vegetables; ask if needed.",
+      "phrase": "빈대떡 하나 주세요.",
+      "photo": {
+        "file": "Korean pancake-Bindaetteok-01.jpg",
+        "credit": "moriza",
+        "license": "CC BY 2.0",
+        "local": "photo-bindae.jpg"
+      }
+    },
+    {
+      "id": "dak",
+      "name": "Dakgangjeong",
+      "ko": "닭강정",
+      "description": "Bite-sized crispy chicken with sweet or spicy glaze.",
+      "where": "Markets and chicken shops",
+      "tip": "Ask which sauce is mild.",
+      "phrase": "안 매운 맛으로 주세요.",
+      "photo": {
+        "file": "Dak-gangjeong.jpg",
+        "credit": "Dr 방원장",
+        "license": "CC BY 4.0",
+        "local": "photo-dak.jpg"
+      }
+    },
+    {
+      "id": "bibim",
+      "name": "Bibimbap",
+      "ko": "비빔밥",
+      "description": "Rice topped with vegetables, protein and sauce; mix before eating.",
+      "where": "Korean restaurants",
+      "tip": "Ask for sauce separately if you prefer.",
+      "phrase": "고추장은 따로 주세요.",
+      "photo": {
+        "file": "Bibimbap, the symbol of Korea.jpg",
+        "credit": "2017019725 김채원",
+        "license": "CC BY-SA 4.0",
+        "local": "photo-bibim.jpg"
+      },
+      "price": "₩12,000 per bowl",
+      "priceNote": "Reported Seoul average, September 2026; not a current menu quote.",
+      "priceSource": "https://en.sedaily.com/finance/2026/10/20/seoul-bibimbap-tops-12000-won-for-first-time"
+    },
+    {
+      "id": "bulgogi",
+      "name": "Bulgogi",
+      "ko": "불고기",
+      "description": "Marinated beef, usually sweet and savory.",
+      "where": "Korean restaurants and banchan shops",
+      "tip": "Check whether it is ready to eat or needs cooking.",
+      "phrase": "불고기 포장해 주세요."
+    },
+    {
+      "id": "juk",
+      "name": "Juk (rice porridge)",
+      "ko": "죽",
+      "description": "Soft warm rice porridge with vegetable, chicken or seafood options.",
+      "where": "Porridge restaurants",
+      "tip": "Ask about the ingredients and any allergies.",
+      "phrase": "죽 포장해 주세요."
+    },
+    {
+      "id": "japchae",
+      "name": "Japchae",
+      "ko": "잡채",
+      "description": "Glass noodles stir-fried with vegetables and sometimes beef.",
+      "where": "Banchan shops and markets",
+      "tip": "Usually lightly sweet and savory.",
+      "phrase": "잡채 주세요.",
+      "photo": {
+        "file": "Japchae.jpg",
+        "credit": "최광모",
+        "license": "CC BY-SA 4.0",
+        "local": "photo-japchae.jpg"
+      }
+    },
+    {
+      "id": "banchan",
+      "name": "Banchan",
+      "ko": "반찬",
+      "description": "Small Korean side dishes sold separately in neighbourhood shops.",
+      "where": "Banchan shops, markets and food halls",
+      "tip": "Choose a small portion and check refrigeration instructions.",
+      "phrase": "조금만 주세요."
+    },
+    {
+      "id": "tteok",
+      "name": "Tteokbokki",
+      "ko": "떡볶이",
+      "description": "Chewy rice cakes in sauce, often spicy.",
+      "where": "Snack shops and markets",
+      "tip": "Look for mild or soy-sauce options.",
+      "phrase": "이거 많이 매워요?",
+      "photo": {
+        "file": "Home made Tteokbokki.JPG",
+        "credit": "Teemeah",
+        "license": "CC BY-SA 4.0",
+        "local": "photo-tteok.jpg"
+      }
+    },
+    {
+      "id": "hotteok",
+      "name": "Hotteok",
+      "ko": "호떡",
+      "description": "Sweet filled pancake, often brown sugar and nuts.",
+      "where": "Street stalls and markets",
+      "tip": "Filling can be very hot; ask about nuts.",
+      "phrase": "호떡 하나 주세요."
+    },
+    {
+      "id": "yakgwa",
+      "name": "Yakgwa",
+      "ko": "약과",
+      "description": "Traditional honey-style fried wheat cookie.",
+      "where": "Markets, bakeries and gift shops",
+      "tip": "Contains wheat and often sesame oil; check label.",
+      "phrase": "약과 하나 주세요."
+    },
+    {
+      "id": "yanggaeng",
+      "name": "Yanggaeng",
+      "ko": "양갱",
+      "description": "Sweet jellied bean confection.",
+      "where": "Traditional sweets shops, marts",
+      "tip": "Enjoy with tea or coffee.",
+      "phrase": "양갱 있어요?"
+    },
+    {
+      "id": "saltbread",
+      "name": "Salt bread",
+      "ko": "소금빵",
+      "description": "Buttery, salty roll popular in Korean bakeries.",
+      "where": "Bakeries and cafés",
+      "tip": "May contain milk and butter.",
+      "phrase": "소금빵 두 개 주세요."
+    },
+    {
+      "id": "bagel",
+      "name": "Korean bakery bagels",
+      "ko": "베이글",
+      "description": "Bakery bagels with fillings, cream cheese or savoury spreads.",
+      "where": "Bagel cafés and bakeries",
+      "tip": "Ask for takeout; keep perishable fillings chilled.",
+      "phrase": "베이글 포장해 주세요."
+    },
+    {
+      "id": "strawberry",
+      "name": "Korean strawberries",
+      "ko": "딸기",
+      "description": "Sweet fresh fruit often available in the colder months.",
+      "where": "Supermarkets, fruit shops and markets",
+      "tip": "Prices vary by season and grade.",
+      "phrase": "딸기 한 팩 주세요."
+    },
+    {
+      "id": "sweetpotato",
+      "name": "Roasted sweet potato",
+      "ko": "군고구마",
+      "description": "Warm roasted sweet potato, convenient for chilly days.",
+      "where": "Markets and some convenience stores",
+      "tip": "Ask whether it is freshly roasted.",
+      "phrase": "군고구마 있어요?"
+    },
+    {
+      "id": "yogurt",
+      "name": "Greek yogurt",
+      "ko": "그릭요거트",
+      "description": "Thick yogurt, plain or with fruit and toppings.",
+      "where": "Supermarkets and yogurt cafés",
+      "tip": "Check ingredients if lactose-sensitive.",
+      "phrase": "플레인 그릭요거트 있어요?"
+    },
+    {
+      "id": "eggs",
+      "name": "Roasted eggs",
+      "ko": "구운 계란",
+      "description": "Cooked eggs sold packed as a convenient snack.",
+      "where": "Convenience stores and supermarkets",
+      "tip": "Check expiry and storage directions.",
+      "phrase": "구운 계란 있어요?"
+    },
+    {
+      "id": "samgye",
+      "name": "Samgyetang",
+      "ko": "삼계탕",
+      "description": "Warm ginseng chicken soup with rice inside a small chicken.",
+      "where": "Specialty Korean restaurants",
+      "tip": "Ask about takeout and ingredients.",
+      "phrase": "삼계탕 포장 돼요?"
+    },
+    {
+      "id": "soup",
+      "name": "Gukbap",
+      "ko": "국밥",
+      "description": "Rice with a hot soup, often pork or beef-based.",
+      "where": "Local restaurants",
+      "tip": "Broth and ingredients vary by type.",
+      "phrase": "국밥 하나 주세요."
+    }
+  ],
+  "phrases": [
+    {
+      "category": "Basics",
+      "en": "Hello",
+      "ko": "안녕하세요",
+      "roman": "annyeonghaseyo",
+      "id": "p0"
+    },
+    {
+      "category": "Basics",
+      "en": "Thank you",
+      "ko": "감사합니다",
+      "roman": "gamsahamnida",
+      "id": "p1"
+    },
+    {
+      "category": "Basics",
+      "en": "Excuse me",
+      "ko": "실례합니다",
+      "roman": "sillyehamnida",
+      "id": "p2"
+    },
+    {
+      "category": "Basics",
+      "en": "I don't speak Korean well.",
+      "ko": "한국어를 잘 못해요.",
+      "roman": "hangugeoreul jal mothaeyo",
+      "id": "p3"
+    },
+    {
+      "category": "Basics",
+      "en": "Do you speak English?",
+      "ko": "영어 하세요?",
+      "roman": "yeongeo haseyo?",
+      "id": "p4"
+    },
+    {
+      "category": "Food",
+      "en": "Can I get this to go?",
+      "ko": "포장해 주세요.",
+      "roman": "pojanghae juseyo",
+      "id": "p5"
+    },
+    {
+      "category": "Food",
+      "en": "Can I eat here?",
+      "ko": "여기서 먹어도 돼요?",
+      "roman": "yeogiseo meogeodo dwaeyo?",
+      "id": "p6"
+    },
+    {
+      "category": "Food",
+      "en": "Is this spicy?",
+      "ko": "이거 매워요?",
+      "roman": "igeo maewoyo?",
+      "id": "p7"
+    },
+    {
+      "category": "Food",
+      "en": "Please make it less spicy.",
+      "ko": "덜 맵게 해 주세요.",
+      "roman": "deol maepge hae juseyo",
+      "id": "p8"
+    },
+    {
+      "category": "Food",
+      "en": "Please put the sauce on the side.",
+      "ko": "소스는 따로 주세요.",
+      "roman": "soseuneun ttaro juseyo",
+      "id": "p9"
+    },
+    {
+      "category": "Food",
+      "en": "What is in this?",
+      "ko": "이거에 뭐가 들어가요?",
+      "roman": "igeoe mwoga deureogayo?",
+      "id": "p10"
+    },
+    {
+      "category": "Food",
+      "en": "Do you have an English menu?",
+      "ko": "영어 메뉴판 있어요?",
+      "roman": "yeongeo menyupan isseoyo?",
+      "id": "p11"
+    },
+    {
+      "category": "Food",
+      "en": "Can I have two, please?",
+      "ko": "두 개 주세요.",
+      "roman": "du gae juseyo",
+      "id": "p12"
+    },
+    {
+      "category": "Food",
+      "en": "I have a food allergy.",
+      "ko": "음식 알레르기가 있어요.",
+      "roman": "eumsik allereugiga isseoyo",
+      "id": "p13"
+    },
+    {
+      "category": "Food",
+      "en": "Does this contain peanuts?",
+      "ko": "이거 땅콩 들어가요?",
+      "roman": "igeo ttangkong deureogayo?",
+      "id": "p14"
+    },
+    {
+      "category": "Shopping",
+      "en": "How much is this?",
+      "ko": "이거 얼마예요?",
+      "roman": "igeo eolmayeyo?",
+      "id": "p15"
+    },
+    {
+      "category": "Shopping",
+      "en": "Can I pay by card?",
+      "ko": "카드 결제 돼요?",
+      "roman": "kadeu gyeolje dwaeyo?",
+      "id": "p16"
+    },
+    {
+      "category": "Shopping",
+      "en": "Can I have a receipt?",
+      "ko": "영수증 주세요.",
+      "roman": "yeongsujeung juseyo",
+      "id": "p17"
+    },
+    {
+      "category": "Shopping",
+      "en": "Do you have a larger size?",
+      "ko": "더 큰 사이즈 있어요?",
+      "roman": "deo keun saijeu isseoyo?",
+      "id": "p18"
+    },
+    {
+      "category": "Shopping",
+      "en": "Can I try this on?",
+      "ko": "입어 봐도 돼요?",
+      "roman": "ibeo bwado dwaeyo?",
+      "id": "p19"
+    },
+    {
+      "category": "Shopping",
+      "en": "Is a tax refund available?",
+      "ko": "택스 리펀 돼요?",
+      "roman": "taekseu ripeon dwaeyo?",
+      "id": "p20"
+    },
+    {
+      "category": "Transit",
+      "en": "Where is the nearest subway station?",
+      "ko": "가까운 지하철역이 어디예요?",
+      "roman": "gakkaun jihacheollyeogi eodiyeyo?",
+      "id": "p21"
+    },
+    {
+      "category": "Transit",
+      "en": "Which way is this exit?",
+      "ko": "이 출구는 어느 쪽이에요?",
+      "roman": "i chulguneun eoneu jjogieyo?",
+      "id": "p22"
+    },
+    {
+      "category": "Transit",
+      "en": "Does this train go to this station?",
+      "ko": "이 열차가 이 역에 가나요?",
+      "roman": "i yeolchaga i yeoge ganayo?",
+      "id": "p23"
+    },
+    {
+      "category": "Transit",
+      "en": "Where do I transfer?",
+      "ko": "어디서 갈아타요?",
+      "roman": "eodiseo garatayo?",
+      "id": "p24"
+    },
+    {
+      "category": "Transit",
+      "en": "Does this bus go here?",
+      "ko": "이 버스가 여기 가나요?",
+      "roman": "i beoseuga yeogi ganayo?",
+      "id": "p25"
+    },
+    {
+      "category": "Transit",
+      "en": "Please take me to this address.",
+      "ko": "이 주소로 가 주세요.",
+      "roman": "i jusoro ga juseyo",
+      "id": "p26"
+    },
+    {
+      "category": "Transit",
+      "en": "Please top up my T-money card.",
+      "ko": "티머니 카드 충전해 주세요.",
+      "roman": "timeoni kadeu chungjeonhae juseyo",
+      "id": "p27"
+    },
+    {
+      "category": "Transit",
+      "en": "Please check the balance.",
+      "ko": "잔액 확인해 주세요.",
+      "roman": "janaek hwaginhae juseyo",
+      "id": "p28"
+    },
+    {
+      "category": "Daily life",
+      "en": "Where is the restroom?",
+      "ko": "화장실이 어디예요?",
+      "roman": "hwajangsiri eodiyeyo?",
+      "id": "p29"
+    },
+    {
+      "category": "Daily life",
+      "en": "Where is the nearest pharmacy?",
+      "ko": "가까운 약국이 어디예요?",
+      "roman": "gakkaun yakgugi eodiyeyo?",
+      "id": "p30"
+    },
+    {
+      "category": "Daily life",
+      "en": "Can I use Wi-Fi?",
+      "ko": "와이파이 쓸 수 있어요?",
+      "roman": "waipai sseul su isseoyo?",
+      "id": "p31"
+    },
+    {
+      "category": "Daily life",
+      "en": "Do you have a bag?",
+      "ko": "봉투 있어요?",
+      "roman": "bongtu isseoyo?",
+      "id": "p32"
+    },
+    {
+      "category": "Daily life",
+      "en": "Where can I throw this away?",
+      "ko": "이거 어디에 버려요?",
+      "roman": "igeo eodie beoryeoyo?",
+      "id": "p33"
+    },
+    {
+      "category": "Help",
+      "en": "Please help me.",
+      "ko": "도와주세요.",
+      "roman": "dowajuseyo",
+      "id": "p34"
+    },
+    {
+      "category": "Help",
+      "en": "I need an interpreter.",
+      "ko": "통역이 필요해요.",
+      "roman": "tongyeogi piryohaeyo",
+      "id": "p35"
+    },
+    {
+      "category": "Help",
+      "en": "Please call an ambulance.",
+      "ko": "구급차 불러 주세요.",
+      "roman": "gugeupcha bulleo juseyo",
+      "id": "p36"
+    },
+    {
+      "category": "Help",
+      "en": "Please call the police.",
+      "ko": "경찰 불러 주세요.",
+      "roman": "gyeongchal bulleo juseyo",
+      "id": "p37"
+    },
+    {
+      "category": "Help",
+      "en": "I need to go to a hospital.",
+      "ko": "병원에 가야 해요.",
+      "roman": "byeongwone gaya haeyo",
+      "id": "p38"
+    }
+  ],
+  "guides": [
+    {
+      "id": "subway",
+      "title": "Find and ride the subway",
+      "tag": "Transit",
+      "description": "Find an entrance, tap your card and board the correct train.",
+      "image": "comic-subway.png",
+      "steps": [
+        [
+          "Find the station",
+          "Look for 지하철 (Subway), the station name and coloured line circles. The large numbered sign marks an entrance/exit."
+        ],
+        [
+          "Tap in",
+          "Use one T-money card per rider. Hold the card flat against the gate reader until it confirms."
+        ],
+        [
+          "Check direction and transfer",
+          "Compare the next station with the route in your map app. For transfers, follow 갈아타는 곳 (Transfer); usually stay inside the paid area, and follow any special gate instructions."
+        ],
+        [
+          "Find your exit",
+          "Follow 나가는 곳 (Exit) and your exit number. Tap out at the exit gate. For an elevator, follow 엘리베이터."
+        ]
+      ],
+      "dialogue": [
+        "Let's find the subway sign.",
+        "Tap your card here.",
+        "This is the transfer sign. Check the direction.",
+        "Exit this way; tap out first."
+      ],
+      "source": "https://english.visitseoul.net/Getting-to-seoul"
+    },
+    {
+      "id": "bus",
+      "title": "Transfer to a city bus",
+      "tag": "Transit",
+      "description": "Find the correct stop and direction, then tap on and off.",
+      "image": "comic-bus.png",
+      "steps": [
+        [
+          "Choose the right stop",
+          "Check the stop name, stop direction and bus number in NAVER Map. The same road can have stops on opposite sides."
+        ],
+        [
+          "Tap when boarding",
+          "Board at the designated entrance, usually the front. Tap your own T-money card."
+        ],
+        [
+          "Prepare to get off",
+          "Check the next stop display; press 하차벨 (stop button) before your stop. Tap out at the exit reader."
+        ],
+        [
+          "Continue walking",
+          "Follow the map after getting off. Tap out when transferring from bus or subway to enable eligible transfer discounts."
+        ]
+      ],
+      "dialogue": [
+        "Is this the right stop?",
+        "Tap in as you board.",
+        "Press the stop button, then tap out.",
+        "Now let's walk to the stream."
+      ],
+      "source": "https://english.visitseoul.net/Getting-to-seoul"
+    },
+    {
+      "id": "walk",
+      "title": "From the exit to the neighbourhood",
+      "tag": "Transit",
+      "description": "Use the map on the street, discover parks and the Cheonggyecheon stream.",
+      "image": "comic-walk.png",
+      "steps": [
+        [
+          "Confirm the exit",
+          "Check the route's recommended exit before leaving the station. Numbered exits can be far apart."
+        ],
+        [
+          "Use your map",
+          "Tap Get directions in this guide. Choose NAVER Map for Korea or Google Maps, confirm the entrance and walking mode."
+        ],
+        [
+          "Find a walking path",
+          "Many central areas are connected by parks and stream-side paths. Use official crossings and stairs or ramps; check closures."
+        ],
+        [
+          "Take a break",
+          "Stop at a café, takeout bakery or small park. No need to plan the whole day."
+        ]
+      ],
+      "dialogue": [
+        "Which exit is on the map?",
+        "We're on the street. Let's find our location.",
+        "The stream is just ahead.",
+        "Time for a coffee break."
+      ],
+      "source": "https://english.visitseoul.net/walking-tour/Cheonggyecheon-1_/636"
+    },
+    {
+      "id": "tmoney",
+      "title": "Using your T-money card",
+      "tag": "Transit",
+      "description": "Top up, check the balance and tap correctly.",
+      "steps": [
+        [
+          "One card per person",
+          "Use a separate card for each traveller, particularly for transfers."
+        ],
+        [
+          "Top up",
+          "Bring the card to a subway recharge machine or a participating convenience store. Cash is commonly needed. Show: 티머니 카드 충전해 주세요."
+        ],
+        [
+          "Check balance",
+          "Use a subway recharge machine or ask a participating convenience store staff member: 잔액 확인해 주세요."
+        ],
+        [
+          "Tap both ways",
+          "Tap on entry and exit for buses and subways. Transfer discounts depend on valid card use and rules. Check the official guide for changes."
+        ]
+      ],
+      "source": "https://english.visitseoul.net/Getting-to-seoul"
+    },
+    {
+      "id": "groceries",
+      "title": "Groceries and takeaway",
+      "tag": "Daily life",
+      "description": "Eat at your own pace and discover local food.",
+      "steps": [
+        [
+          "Convenience stores",
+          "Look for CU, GS25, 7-Eleven or emart24. Buy ready-to-eat meals, drinks, snacks and basic necessities."
+        ],
+        [
+          "Supermarkets and markets",
+          "Try fruit, eggs, yogurt, rice, Korean side dishes and packaged snacks. Department store food halls can be convenient too."
+        ],
+        [
+          "Order takeaway",
+          "Show 포장해 주세요. (Please pack this to go). Some market stalls only accept particular payment methods."
+        ],
+        [
+          "Store food safely",
+          "Follow the label's refrigeration and use-by instructions. Ask about ingredients if you have allergies."
+        ]
+      ],
+      "source": "https://english.visitseoul.net/"
+    },
+    {
+      "id": "shopping",
+      "title": "Shopping like a local",
+      "tag": "Daily life",
+      "description": "Find beauty stores, fashion, home goods and crafts.",
+      "steps": [
+        [
+          "Daiso",
+          "Look for affordable stationery, toiletries, small travel supplies and household goods."
+        ],
+        [
+          "Olive Young",
+          "Explore beauty and skincare; ask for help if product labels are unclear."
+        ],
+        [
+          "Department stores and duty-free",
+          "Food halls, fashion and gifts are often in one building. Check whether tax-free purchases require a passport and departure details."
+        ],
+        [
+          "Crafts and local designers",
+          "Insa-dong has craft shops; Seongsu, Hannam and Hongdae have fashion or independent shops. Check specific stores in maps."
+        ]
+      ],
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?dataSetId=263&menuSn=929&vcontsId=248785"
+    },
+    {
+      "id": "etiquette",
+      "title": "Everyday habits",
+      "tag": "Daily life",
+      "description": "A few practical details for comfortable daily life.",
+      "steps": [
+        [
+          "Eat and pay",
+          "At many casual restaurants, order at a table or kiosk and pay at the counter. Look for English options or show the Korean phrases."
+        ],
+        [
+          "Keep public space comfortable",
+          "Queue for boarding, let riders exit first, avoid blocking escalators and keep calls quiet."
+        ],
+        [
+          "Waste and recycling",
+          "Follow the accommodation's instructions for general, recyclable and food waste. There is no single bin rule for every building."
+        ],
+        [
+          "Respect residential areas",
+          "Some traditional neighbourhoods have visitor restrictions. Follow signs, keep voices down and do not photograph residents without permission."
+        ]
+      ],
+      "source": "https://english.visitseoul.net/"
+    },
+    {
+      "id": "help",
+      "title": "When you need help",
+      "tag": "Daily life",
+      "description": "Useful contacts, language and location help.",
+      "steps": [
+        [
+          "Emergency",
+          "Call 119 for fire or ambulance; call 112 for police. Show your location and describe the emergency."
+        ],
+        [
+          "Pharmacy",
+          "Look for 약국 (pharmacy). Ask a pharmacist or medical professional about medication."
+        ],
+        [
+          "Tourist information",
+          "For general travel assistance see the official Visit Seoul and Visit Korea websites."
+        ],
+        [
+          "Save key information",
+          "Keep a copy of the Korean address of your accommodation and a useful Korean phrase available offline."
+        ]
+      ],
+      "source": "https://english.visitseoul.net/"
+    }
+  ],
+  "searches": [
+    {
+      "category": "convenience",
+      "name": "Convenience stores",
+      "ko": "편의점",
+      "icon": "store"
+    },
+    {
+      "category": "convenience",
+      "name": "Supermarkets",
+      "ko": "마트",
+      "icon": "store"
+    },
+    {
+      "category": "convenience",
+      "name": "Pharmacies",
+      "ko": "약국",
+      "icon": "cross"
+    },
+    {
+      "category": "convenience",
+      "name": "Hospitals",
+      "ko": "병원",
+      "icon": "cross"
+    },
+    {
+      "category": "convenience",
+      "name": "ATMs",
+      "ko": "ATM",
+      "icon": "store"
+    },
+    {
+      "category": "convenience",
+      "name": "Restrooms",
+      "ko": "화장실",
+      "icon": "store"
+    },
+    {
+      "category": "convenience",
+      "name": "Laundromats",
+      "ko": "코인세탁소",
+      "icon": "store"
+    },
+    {
+      "category": "food",
+      "name": "Gimbap",
+      "ko": "김밥",
+      "icon": "food"
+    },
+    {
+      "category": "food",
+      "name": "Korean side dishes",
+      "ko": "반찬가게",
+      "icon": "food"
+    },
+    {
+      "category": "food",
+      "name": "Porridge",
+      "ko": "죽",
+      "icon": "food"
+    },
+    {
+      "category": "food",
+      "name": "Salad & poke",
+      "ko": "샐러드 포케",
+      "icon": "food"
+    },
+    {
+      "category": "food",
+      "name": "Korean barbecue",
+      "ko": "고깃집",
+      "icon": "food"
+    },
+    {
+      "category": "cafe",
+      "name": "Bagel shops",
+      "ko": "베이글",
+      "icon": "coffee"
+    },
+    {
+      "category": "cafe",
+      "name": "Bakeries",
+      "ko": "베이커리",
+      "icon": "coffee"
+    },
+    {
+      "category": "cafe",
+      "name": "Coffee shops",
+      "ko": "카페",
+      "icon": "coffee"
+    },
+    {
+      "category": "activities",
+      "name": "Gyms",
+      "ko": "헬스장",
+      "icon": "activity"
+    },
+    {
+      "category": "activities",
+      "name": "Craft classes",
+      "ko": "공방 체험",
+      "icon": "activity"
+    },
+    {
+      "category": "sights",
+      "name": "Parks",
+      "ko": "공원",
+      "icon": "camera"
+    },
+    {
+      "category": "heritage",
+      "name": "Museums",
+      "ko": "박물관",
+      "icon": "landmark"
+    },
+    {
+      "category": "shopping",
+      "name": "Daiso",
+      "ko": "다이소",
+      "icon": "bag"
+    },
+    {
+      "category": "shopping",
+      "name": "Olive Young",
+      "ko": "올리브영",
+      "icon": "bag"
+    },
+    {
+      "category": "shopping",
+      "name": "Department stores",
+      "ko": "백화점",
+      "icon": "bag"
+    },
+    {
+      "category": "shopping",
+      "name": "Duty-free",
+      "ko": "면세점",
+      "icon": "bag"
+    },
+    {
+      "category": "shopping",
+      "name": "Fashion stores",
+      "ko": "옷가게",
+      "icon": "bag"
+    },
+    {
+      "category": "shopping",
+      "name": "Craft shops",
+      "ko": "공방",
+      "icon": "bag"
+    },
+    {
+      "category": "transit",
+      "name": "Nearby subway stations",
+      "ko": "지하철역",
+      "icon": "train"
+    },
+    {
+      "category": "transit",
+      "name": "Nearby bus stops",
+      "ko": "버스정류장",
+      "icon": "bus"
+    }
+  ]
+}
