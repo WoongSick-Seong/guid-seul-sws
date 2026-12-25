@@ -1,24 +1,30 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#173c35">
-<meta name="description" content="An English-language local living guide to Seoul: food, neighbourhoods, transport, useful Korean and nearby places.">
-<title>Seoul, at your pace</title>
-<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon-192.png"><link rel="apple-touch-icon" href="./assets/icon-192.png"><link rel="stylesheet" href="./css/style.css">
-<script defer src="./js/map.js"></script><script defer src="./js/app.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#233f34">
+  <meta name="description" content="A personal illustrated winter travel guide to Seoul. Explore at your own pace and collect memories together.">
+  <title>Seoul, at your pace</title>
+  <link rel="icon" href="./assets/icon-192.png">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./css/style.css?v=2.0.1">
+  <script src="./js/zip.js?v=2.0.1" defer></script>
+  <script src="./js/app.js?v=2.0.1" defer></script>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="top-inner"><button class="brand" data-page="home" aria-label="Home"><span class="brand-icon">S<span>.</span></span><span>seoul<span class="brand-sub">at your pace</span></span></button><div class="top-actions"><button class="icon-btn" data-action="search" aria-label="Search destinations" title="Search"><span data-icon="search"></span></button><button class="icon-btn" data-page="settings" aria-label="Settings" title="Settings"><span data-icon="settings"></span></button></div></div></header>
-<main id="main" tabindex="-1" aria-live="polite"><p class="loading">Loading your Seoul guide…</p></main>
-<nav class="bottom" aria-label="Main navigation"><div class="bottom-inner">
-<button data-page="home"><span data-icon="home"></span><span>Today</span></button>
-<button data-page="explore"><span data-icon="compass"></span><span>Explore</span></button>
-<button data-page="transit"><span data-icon="train"></span><span>Transit</span></button>
-<button data-page="korean"><span data-icon="chat"></span><span>Korean</span></button>
-<button data-page="saved"><span data-icon="heart"></span><span>My Seoul</span></button>
-</div></nav>
-<dialog id="modal" aria-labelledby="dialog-title"><div id="modal-body"></div></dialog>
-<div id="toast" role="status" class="toast" hidden></div>
-<script>if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}</script>
-</body></html>
+<body class="weather-neutral">
+  <a href="#main" class="skip">Skip to content</a>
+  <div id="ambient" aria-hidden="true"></div>
+  <header class="masthead">
+    <a class="brand" href="#home" aria-label="Home"><span>Seoul, at your pace</span><small>WINTER IN SEOUL</small></a>
+    <button id="menu-button" type="button" class="icon-button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </header>
+  <main id="main" tabindex="-1" aria-live="off"><section class="initial"><h1>Your Seoul adventure</h1><p>Loading your travel journal…</p></section></main>
+  <nav id="bottom-nav" class="bottom-nav" aria-label="Main navigation"></nav>
+  <dialog id="dialog" class="dialog"><div id="dialog-content"></div><button id="dialog-close" class="secondary wide" type="button">Close</button></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="celebration" aria-hidden="true"></div>
+  <noscript><div class="initial">Please enable JavaScript to use this travel journal.</div></noscript>
+</body>
+</html>

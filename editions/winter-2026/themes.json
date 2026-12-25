@@ -1,0 +1,623 @@
+[
+  {
+    "id": "historic",
+    "title": "Historic Seoul & Winter Lights",
+    "route": "Gwanghwamun → Gyeongbokgung → Cheonggyecheon",
+    "mood": "Royal history, glowing water & a warm pause",
+    "description": "A day of Korean history, spontaneous food stops and an evening of light. Move between the palace and stream at your own pace.",
+    "arrival": "Gwanghwamun Station or Gyeongbokgung Station; confirm exact exit in map app.",
+    "duration": "Half day or evening",
+    "tags": [
+      "Heritage",
+      "Outdoors",
+      "Festival"
+    ],
+    "introComic": "historic-1",
+    "introDialogue": [
+      "Where should we go today?",
+      "Let's discover something new together.",
+      "A warm pause sounds perfect.",
+      "We've made another little Seoul memory."
+    ],
+    "postcard": "historic-postcard",
+    "steps": [
+      {
+        "id": "historic-01",
+        "ref": "subway",
+        "optional": false
+      },
+      {
+        "id": "historic-02",
+        "ref": "gwanghwamun",
+        "optional": false
+      },
+      {
+        "id": "historic-extra-01",
+        "ref": "hanbok-rental",
+        "optional": true
+      },
+      {
+        "id": "historic-03",
+        "ref": "gyeongbok",
+        "optional": false
+      },
+      {
+        "id": "historic-04",
+        "ref": "historic-food",
+        "optional": false
+      },
+      {
+        "id": "historic-05",
+        "ref": "winter",
+        "optional": false
+      },
+      {
+        "id": "historic-06",
+        "ref": "historic-gift",
+        "optional": false
+      },
+      {
+        "id": "historic-07",
+        "ref": "cheonggye",
+        "optional": false
+      }
+    ],
+    "events": [
+      "light-gwang",
+      "market-gwang",
+      "lantern",
+      "bell",
+      "skate"
+    ]
+  },
+  {
+    "id": "hanok",
+    "title": "Hanbok, Hanok & Heritage",
+    "route": "Anguk → Bukchon → Samcheong-dong → Insadong",
+    "mood": "Old lanes, traditional clothing & crafts",
+    "description": "A soft, creative day with an optional hanbok experience, art, warm tea and Korean craft souvenirs. Visit the homes respectfully and in permitted hours.",
+    "arrival": "Anguk Station. Hanbok rental near Gyeongbokgung is an optional detour.",
+    "duration": "Half day",
+    "tags": [
+      "Heritage",
+      "Art",
+      "Shopping"
+    ],
+    "introComic": "hanbok",
+    "introDialogue": [
+      "A hanbok day or a little quiet walk?",
+      "Traditional colors look beautiful!",
+      "Let's enjoy the old lanes respectfully.",
+      "Another memory for our Seoul album."
+    ],
+    "postcard": "hanok-postcard",
+    "steps": [
+      {
+        "id": "hanok-01",
+        "ref": "subway",
+        "optional": false
+      },
+      {
+        "id": "hanok-02",
+        "ref": "quiet",
+        "optional": false
+      },
+      {
+        "id": "hanok-extra-01",
+        "ref": "hanbok-rental",
+        "optional": true
+      },
+      {
+        "id": "hanok-03",
+        "ref": "bukchon",
+        "optional": false
+      },
+      {
+        "id": "hanok-04",
+        "ref": "samcheong",
+        "optional": false
+      },
+      {
+        "id": "hanok-05",
+        "ref": "hanok-food",
+        "optional": false
+      },
+      {
+        "id": "hanok-06",
+        "ref": "hanok-gift",
+        "optional": false
+      },
+      {
+        "id": "hanok-07",
+        "ref": "insa",
+        "optional": false
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "myeongdong",
+    "title": "Beauty, Street Food & Namsan",
+    "route": "Myeongdong → Namsan Park → N Seoul Tower",
+    "mood": "Style, shopping & city views",
+    "description": "A warm city day for fashion and skincare, then a relaxed winter view of Seoul. Enjoy outside viewpoints even if the observatory is closed.",
+    "arrival": "Myeongdong Station; use the map to reach the hillside or tower plaza.",
+    "duration": "Flexible half day",
+    "tags": [
+      "Shopping",
+      "Outdoors",
+      "Night"
+    ],
+    "introComic": "myeongdong-1",
+    "introDialogue": [
+      "Where should we go today?",
+      "Let's discover something new together.",
+      "A warm pause sounds perfect.",
+      "We've made another little Seoul memory."
+    ],
+    "postcard": "myeongdong-postcard",
+    "steps": [
+      {
+        "id": "myeongdong-01",
+        "ref": "subway",
+        "optional": false
+      },
+      {
+        "id": "myeongdong-02",
+        "ref": "myeongdong",
+        "optional": false
+      },
+      {
+        "id": "myeongdong-03",
+        "ref": "myeong-food",
+        "optional": false
+      },
+      {
+        "id": "myeongdong-04",
+        "ref": "myeong-gift",
+        "optional": false
+      },
+      {
+        "id": "myeongdong-05",
+        "ref": "winter",
+        "optional": false
+      },
+      {
+        "id": "myeongdong-06",
+        "ref": "namsanpark",
+        "optional": false
+      },
+      {
+        "id": "myeongdong-07",
+        "ref": "ntower",
+        "optional": false
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "ddp",
+    "title": "Design, Fashion & Euljiro Nights",
+    "route": "Dongdaemun DDP → Fashion district → Euljiro",
+    "mood": "Architecture, modern Korean design & winter lights",
+    "description": "For creative, fashion-conscious travelers who like wandering without a rigid schedule. Enjoy indoor breaks and return for lights if they are running.",
+    "arrival": "Dongdaemun History & Culture Park Station; map exact exit.",
+    "duration": "Half day or evening",
+    "tags": [
+      "Art",
+      "Shopping",
+      "Festival"
+    ],
+    "introComic": "ddp-1",
+    "introDialogue": [
+      "Where should we go today?",
+      "Let's discover something new together.",
+      "A warm pause sounds perfect.",
+      "We've made another little Seoul memory."
+    ],
+    "postcard": "ddp-postcard",
+    "steps": [
+      {
+        "id": "ddp-01",
+        "ref": "subway",
+        "optional": false
+      },
+      {
+        "id": "ddp-02",
+        "ref": "ddp",
+        "optional": false
+      },
+      {
+        "id": "ddp-03",
+        "ref": "dongdaemun-fashion",
+        "optional": false
+      },
+      {
+        "id": "ddp-04",
+        "ref": "ddp-food",
+        "optional": false
+      },
+      {
+        "id": "ddp-05",
+        "ref": "museum",
+        "optional": false
+      },
+      {
+        "id": "ddp-06",
+        "ref": "ddp-gift",
+        "optional": false
+      },
+      {
+        "id": "ddp-07",
+        "ref": "euljiro",
+        "optional": false
+      }
+    ],
+    "events": [
+      "ddp-light",
+      "ddp-jan",
+      "seoulcon",
+      "ddp-count"
+    ]
+  },
+  {
+    "id": "seongsu",
+    "title": "Seoul Forest, Fashion & Cafés",
+    "route": "Seoul Forest → Seongsu boutiques → Café streets",
+    "mood": "Active morning, fashion & coffee",
+    "description": "A relaxed mix of walking, skincare and fashion, then coffee and warm pastries. Ideal for a couple who enjoys little discoveries.",
+    "arrival": "Seoul Forest Station or Ttukseom Station; check the best route.",
+    "duration": "Flexible 2–5 hours",
+    "tags": [
+      "Outdoors",
+      "Shopping",
+      "Food"
+    ],
+    "introComic": "seongsu-1",
+    "introDialogue": [
+      "Where should we go today?",
+      "Let's discover something new together.",
+      "A warm pause sounds perfect.",
+      "We've made another little Seoul memory."
+    ],
+    "postcard": "seongsu-postcard",
+    "steps": [
+      {
+        "id": "seongsu-01",
+        "ref": "subway",
+        "optional": false
+      },
+      {
+        "id": "seongsu-02",
+        "ref": "forest",
+        "optional": false
+      },
+      {
+        "id": "seongsu-03",
+        "ref": "seongsufashion",
+        "optional": false
+      },
+      {
+        "id": "seongsu-04",
+        "ref": "seongsu-food",
+        "optional": false
+      },
+      {
+        "id": "seongsu-05",
+        "ref": "winter",
+        "optional": false
+      },
+      {
+        "id": "seongsu-06",
+        "ref": "seongsu-gift",
+        "optional": false
+      },
+      {
+        "id": "seongsu-07",
+        "ref": "seongsucafe",
+        "optional": false
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "hongdae",
+    "title": "Yeonnam & Hongdae Local Life",
+    "route": "Yeonnam greenway → Hongdae → creative streets",
+    "mood": "Music, small shops & sweet café moments",
+    "description": "Walk a little, find delicious baked goods, and follow whatever music or shop catches your attention. No strict timetable.",
+    "arrival": "Hongik University Station; choose exit with the map.",
+    "duration": "Afternoon or evening",
+    "tags": [
+      "Food",
+      "Shopping",
+      "Night"
+    ],
+    "introComic": "hongdae-1",
+    "introDialogue": [
+      "Where should we go today?",
+      "Let's discover something new together.",
+      "A warm pause sounds perfect.",
+      "We've made another little Seoul memory."
+    ],
+    "postcard": "hongdae-postcard",
+    "steps": [
+      {
+        "id": "hongdae-01",
+        "ref": "subway",
+        "optional": false
+      },
+      {
+        "id": "hongdae-02",
+        "ref": "yeonnam",
+        "optional": false
+      },
+      {
+        "id": "hongdae-03",
+        "ref": "hongdae",
+        "optional": false
+      },
+      {
+        "id": "hongdae-04",
+        "ref": "hongdae-food",
+        "optional": false
+      },
+      {
+        "id": "hongdae-05",
+        "ref": "winter",
+        "optional": false
+      },
+      {
+        "id": "hongdae-06",
+        "ref": "hongdae-gift",
+        "optional": false
+      },
+      {
+        "id": "hongdae-07",
+        "ref": "hongdae-night",
+        "optional": false
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "mangwon",
+    "title": "Market & Han River Day",
+    "route": "Mangwon Market → Mangwon Hangang Park → Hapjeong",
+    "mood": "Local food, river air & a cozy finish",
+    "description": "A very everyday Seoul day: market food, a gentle riverside walk, and a warm café. Choose shorter walks in bitter wind.",
+    "arrival": "Mangwon Station; use bus or an easy walk to the river as directed by map.",
+    "duration": "2–4 hours",
+    "tags": [
+      "Food",
+      "Outdoors",
+      "Local"
+    ],
+    "introComic": "mangwon-1",
+    "introDialogue": [
+      "Where should we go today?",
+      "Let's discover something new together.",
+      "A warm pause sounds perfect.",
+      "We've made another little Seoul memory."
+    ],
+    "postcard": "mangwon-postcard",
+    "steps": [
+      {
+        "id": "mangwon-01",
+        "ref": "bus",
+        "optional": false
+      },
+      {
+        "id": "mangwon-02",
+        "ref": "mangwon",
+        "optional": false
+      },
+      {
+        "id": "mangwon-03",
+        "ref": "mangwon-food",
+        "optional": false
+      },
+      {
+        "id": "mangwon-04",
+        "ref": "winter",
+        "optional": false
+      },
+      {
+        "id": "mangwon-05",
+        "ref": "mangwon-gift",
+        "optional": false
+      },
+      {
+        "id": "mangwon-06",
+        "ref": "hangang",
+        "optional": false
+      },
+      {
+        "id": "mangwon-07",
+        "ref": "hapjeong",
+        "optional": false
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "hannam",
+    "title": "Hannam Style, Art & Itaewon",
+    "route": "Hannam boutiques → Leeum → Itaewon",
+    "mood": "Design, galleries & global tastes",
+    "description": "Good for fashion and museum lovers. Warm indoor art stops balance winter wandering. Choose whichever meal or neighborhood appeals today.",
+    "arrival": "Hangangjin Station near Hannam and Leeum.",
+    "duration": "Flexible half day",
+    "tags": [
+      "Art",
+      "Shopping",
+      "Food"
+    ],
+    "introComic": "hannam-1",
+    "introDialogue": [
+      "Where should we go today?",
+      "Let's discover something new together.",
+      "A warm pause sounds perfect.",
+      "We've made another little Seoul memory."
+    ],
+    "postcard": "hannam-postcard",
+    "steps": [
+      {
+        "id": "hannam-01",
+        "ref": "subway",
+        "optional": false
+      },
+      {
+        "id": "hannam-02",
+        "ref": "hannam",
+        "optional": false
+      },
+      {
+        "id": "hannam-03",
+        "ref": "leeum",
+        "optional": false
+      },
+      {
+        "id": "hannam-04",
+        "ref": "museum",
+        "optional": false
+      },
+      {
+        "id": "hannam-05",
+        "ref": "hannam-food",
+        "optional": false
+      },
+      {
+        "id": "hannam-06",
+        "ref": "hannam-gift",
+        "optional": false
+      },
+      {
+        "id": "hannam-07",
+        "ref": "itaewon",
+        "optional": false
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "coex",
+    "title": "COEX, Books & Bongeunsa",
+    "route": "Samseong → Starfield Library → Bongeunsa → COEX",
+    "mood": "Warm indoor spaces with a quiet temple pause",
+    "description": "An excellent cold, snowy or rainy day. Explore books and shops, step outdoors for the temple if conditions are good, then take a leisurely meal.",
+    "arrival": "Samseong Station or Bongeunsa Station; use the mall access map.",
+    "duration": "2–5 hours",
+    "tags": [
+      "Indoors",
+      "Shopping",
+      "Heritage"
+    ],
+    "introComic": "coex-1",
+    "introDialogue": [
+      "Where should we go today?",
+      "Let's discover something new together.",
+      "A warm pause sounds perfect.",
+      "We've made another little Seoul memory."
+    ],
+    "postcard": "coex-postcard",
+    "steps": [
+      {
+        "id": "coex-01",
+        "ref": "subway",
+        "optional": false
+      },
+      {
+        "id": "coex-02",
+        "ref": "library",
+        "optional": false
+      },
+      {
+        "id": "coex-03",
+        "ref": "temple",
+        "optional": false
+      },
+      {
+        "id": "coex-04",
+        "ref": "bongeunsa",
+        "optional": false
+      },
+      {
+        "id": "coex-05",
+        "ref": "coex-food",
+        "optional": false
+      },
+      {
+        "id": "coex-06",
+        "ref": "coex-gift",
+        "optional": false
+      },
+      {
+        "id": "coex-07",
+        "ref": "coexmall",
+        "optional": false
+      }
+    ],
+    "events": []
+  },
+  {
+    "id": "jamsil",
+    "title": "Jamsil, Lake & Skyline",
+    "route": "Lotte World Mall → Seokchon Lake → Seoul Sky",
+    "mood": "A lakeside date, shopping & tall city views",
+    "description": "An ideal blend of indoor shopping, low-key exercise and city views. Decide whether to visit the paid observatory depending on weather and mood.",
+    "arrival": "Jamsil Station; follow the mall and lake signs.",
+    "duration": "Half day or evening",
+    "tags": [
+      "Indoors",
+      "Outdoors",
+      "Shopping"
+    ],
+    "introComic": "jamsil-1",
+    "introDialogue": [
+      "Where should we go today?",
+      "Let's discover something new together.",
+      "A warm pause sounds perfect.",
+      "We've made another little Seoul memory."
+    ],
+    "postcard": "jamsil-postcard",
+    "steps": [
+      {
+        "id": "jamsil-01",
+        "ref": "subway",
+        "optional": false
+      },
+      {
+        "id": "jamsil-02",
+        "ref": "lotte",
+        "optional": false
+      },
+      {
+        "id": "jamsil-03",
+        "ref": "jamsil-food",
+        "optional": false
+      },
+      {
+        "id": "jamsil-04",
+        "ref": "winter",
+        "optional": false
+      },
+      {
+        "id": "jamsil-05",
+        "ref": "lake",
+        "optional": false
+      },
+      {
+        "id": "jamsil-06",
+        "ref": "jamsil-gift",
+        "optional": false
+      },
+      {
+        "id": "jamsil-07",
+        "ref": "sky",
+        "optional": false
+      }
+    ],
+    "events": []
+  }
+]

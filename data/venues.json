@@ -1,0 +1,154 @@
+{
+  "tosok": {
+    "id": "tosok",
+    "name": "Tosokchon Samgyetang",
+    "ko": "토속촌삼계탕",
+    "description": "Ginseng chicken soup near the palace; one hot bowl is a warming winter option.",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=97919",
+    "query": "토속촌삼계탕 서울"
+  },
+  "hwang": {
+    "id": "hwang",
+    "name": "Hwangsaengga Kalguksu",
+    "ko": "황생가칼국수",
+    "description": "Knife-cut noodles and handmade large dumplings; lines can form.",
+    "source": "https://guide.michelin.com/kr/en/seoul-capital-area/kr-seoul/restaurant/hwangsaengga-kalguksu",
+    "query": "황생가칼국수 서울"
+  },
+  "bagel": {
+    "id": "bagel",
+    "name": "London Bagel Museum Anguk",
+    "ko": "런던베이글뮤지엄 안국점",
+    "description": "Bagels, spreads and takeaway; check the live queue before committing.",
+    "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=191147",
+    "query": "런던베이글뮤지엄 안국점 서울"
+  },
+  "osegye": {
+    "id": "osegye",
+    "name": "Osegyehyang",
+    "ko": "오세계향",
+    "description": "Vegetarian Korean dishes and noodles in Insadong.",
+    "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=79756",
+    "query": "오세계향 서울"
+  },
+  "kyoja": {
+    "id": "kyoja",
+    "name": "Myeongdong Kyoja Main",
+    "ko": "명동교자 본점",
+    "description": "Kalguksu noodle soup, mandu and garlicky kimchi.",
+    "source": "https://guide.michelin.com/en/seoul-capital-area/kr-seoul/restaurant/myeongdong-kyoja",
+    "query": "명동교자 본점 서울"
+  },
+  "jin": {
+    "id": "jin",
+    "name": "Jin Ok Hwa Original Chicken",
+    "ko": "진옥화할매원조닭한마리",
+    "description": "Whole chicken simmered in a shared hot pot. Ask staff for help with cooking.",
+    "source": "https://world.nol.com/pois/29d1df73-cecf-4411-b089-47c7832166b1?lang=en",
+    "query": "진옥화할매원조닭한마리 서울"
+  },
+  "woo": {
+    "id": "woo",
+    "name": "Woo Lae Oak",
+    "ko": "우래옥",
+    "description": "Pyongyang-style cold noodles or Korean dishes; check menu and prices.",
+    "source": "https://guide.michelin.com/kr/en/seoul-capital-area/kr-seoul/restaurant/woo-lae-oak",
+    "query": "우래옥 서울"
+  },
+  "onion": {
+    "id": "onion",
+    "name": "Cafe Onion Seongsu",
+    "ko": "어니언 성수",
+    "description": "Industrial-style bakery cafe with pastries and coffee.",
+    "source": "https://english.visitseoul.net/eat/Cafe-Onion/ENP020587",
+    "query": "어니언 성수 서울"
+  },
+  "daelim": {
+    "id": "daelim",
+    "name": "Daelim Changgo Gallery",
+    "ko": "대림창고",
+    "description": "Coffee and baked treats inside a repurposed red-brick building.",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=112805",
+    "query": "대림창고 서울"
+  },
+  "layered": {
+    "id": "layered",
+    "name": "Cafe Layered Yeonnam",
+    "ko": "카페 레이어드 연남점",
+    "description": "Scones, cakes and coffee in a vintage-inspired atmosphere.",
+    "source": "https://english.visitseoul.net/area/cafe-layered/ENP74gju2",
+    "query": "카페 레이어드 연남점 서울"
+  },
+  "toma": {
+    "id": "toma",
+    "name": "Yeonnam Toma",
+    "ko": "연남토마 연남점",
+    "description": "Casual Italian-Japanese fusion, a change from Korean meals.",
+    "source": "https://world.nol.com/pois/28c741b3-1f61-4255-bc2a-592db8fe9638",
+    "query": "연남토마 연남점 서울"
+  },
+  "wooirak": {
+    "id": "wooirak",
+    "name": "Wooyirak Mangwon",
+    "ko": "우이락 망원본점",
+    "description": "Stuffed fried peppers and savory pancakes; ask about spice and ingredients.",
+    "source": "https://english.visitseoul.net/restaurants/WooyirakMangwon/ENPqv9fch",
+    "query": "우이락 망원본점 서울"
+  },
+  "hotteok": {
+    "id": "hotteok",
+    "name": "Hunhun Hotteok",
+    "ko": "훈훈호떡",
+    "description": "A sweet or savory hotteok market snack. Check the stall hours on arrival.",
+    "source": "https://artyshineseoul.blog/2026/08/28/seoul-mangwon-market-hunhun-hotteok-review-2000-won-cheese-corn-honey-hotteok-cafe-m-market-food-welcome/",
+    "query": "훈훈호떡 서울"
+  },
+  "plant": {
+    "id": "plant",
+    "name": "PLANT Itaewon",
+    "ko": "플랜트 이태원",
+    "description": "Plant-based bowls, wraps and cake; a comfortable vegan option.",
+    "source": "https://english.visitseoul.net/itaewon/PLANT/ENPwcrlov",
+    "query": "플랜트 이태원 서울"
+  },
+  "buzza": {
+    "id": "buzza",
+    "name": "Buzza Pizza First Branch",
+    "ko": "부자피자 1호점",
+    "description": "Wood-fired pizza near Hangangjin; check live opening hours.",
+    "source": "https://delistationkorea.com/en/hangangjin-wood-fired-pizza-buzza/",
+    "query": "부자피자 1호점 서울"
+  },
+  "terarosa": {
+    "id": "terarosa",
+    "name": "Terarosa COEX",
+    "ko": "테라로사 코엑스점",
+    "description": "Coffee break and bakery items at COEX.",
+    "source": "https://m.starfield.co.kr/coexmall/store/about?lang=en",
+    "query": "테라로사 코엑스점 서울"
+  },
+  "place": {
+    "id": "place",
+    "name": "The Place COEX",
+    "ko": "더플레이스 코엑스점",
+    "description": "Italian-style pasta and pizza; a warm indoor meal.",
+    "source": "https://m.starfield.co.kr/coexmall/store/about?lang=en",
+    "query": "더플레이스 코엑스점 서울"
+  },
+  "bills": {
+    "id": "bills",
+    "name": "bills Jamsil",
+    "ko": "빌즈 잠실",
+    "description": "Brunch, coffee and all-day food inside Lotte World Mall.",
+    "source": "https://www.billskorea.com/en/locations/jamsil",
+    "query": "빌즈 잠실 서울"
+  },
+  "jbout": {
+    "id": "jbout",
+    "name": "JBout",
+    "ko": "제이바웃",
+    "description": "Lake-side cafe for coffee and a rest.",
+    "source": "https://english.visitseoul.net/editorspicks/SeokchonLakeScenery_/33229",
+    "query": "제이바웃 서울"
+  }
+}

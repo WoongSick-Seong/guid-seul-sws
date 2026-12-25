@@ -1,27 +1,29 @@
-# Sources and attribution
+# Sources and credits — verified 2026-12-25
+Each place and venue in data/content.json and data/venues.json has a direct guide or map-search link. Venue choices are samples to help independent travelers, not bookings or live recommendations. Current ratings, photos and hours are obtained by the traveler via the external links.
 
-## Transit
-- [Seoul Metropolitan Government bus stop locations](https://data.seoul.go.kr/dataList/OA-15067/S/1/datasetView.do) — 2026-11-02; No stated usage restrictions. Selected station rows grouped by nearby same-name station; bus ferry rows excluded. Coordinates converted into static JSON.
-- [Seoul T Data station coordinate information](https://t-data.seoul.go.kr/dataprovide/trafficdataviewfile.do?data_id=36) — 2026-10-13 (data.go.kr listing); Attribution (BY). Selected station rows grouped by nearby same-name station; bus ferry rows excluded. Coordinates converted into static JSON.
+## Seasonal and time-sensitive
+- Official 2026 Seoul Winter Festival: https://www.winterfestival.co.kr/en/program-festivals ; https://english.seoul.go.kr/2026-seoul-winter-festival/
+- 2026 Seoul Lantern Festival: https://english.visitseoul.net/events/2026SeoulLanternFestival/ENPi0rhml (Dec 11 2026–Jan 31 2027; 18:00–23:00)
+- Gwanghwamun market and lights Dec 11–Jan 10; published show hours differ between official pages, so guide directs to current organizer: https://www.seoullightgwanghwamun.com/
+- DDP main media facade Dec 17–31; January regular show Jan 1–31 per festival guide. https://english.visitseoul.net/events/SeoulLightDDP2026Winter/ENP4vpsb4 ; https://ddp.or.kr/
+- Bosingak bell festival Dec 31–Jan 1 and Seoul Plaza ice rink Dec 18–Feb 9 per SMG; SEOULCon Dec 29–Jan 1 https://www.seoul-con.com/
+- Gyeongbokgung winter opening and hanbok admission: https://royal.khs.go.kr/ENG/contents/E700000000.do
+- Bukchon red zone notice: https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/
+- N Seoul Tower January–March 2027 remodeling notice from VisitKorea: https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88026 — confirm actual closure with tower.
+- Leeum visiting rules and Jan 1 closure: https://www.leeumhoam.org/leeum/info/visit?lang=en
+- Hanbok rental option: https://hanboknamglobal.com/locations/gyeongbokgung/ ; https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=63312
+- Place tourism information: Visit Seoul, VisitKorea, Royal Palaces and Tombs Center, and official venue links in content.
+- Restaurant sources: Michelin Guide, VisitKorea, Visit Seoul and individual venues; selected alternatives may use third-party guide entries as noted in data. No ratings invented; real reviews provided via Google Maps searches.
 
-## Online services
-- [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [tile usage policy](https://operations.osmfoundation.org/policies/tiles/). Only visible tiles are requested, not bundled or prefetched for offline use.
-- [Open-Meteo weather](https://open-meteo.com/en/docs) and [air quality](https://open-meteo.com/en/docs/air-quality-api). Attribution: Open-Meteo and CAMS for air quality. [Terms](https://open-meteo.com/en/terms).
-- [Google Maps URLs](https://developers.google.com/maps/documentation/urls/get-started).
-- [NAVER Maps URL scheme](https://guide.ncloud-docs.com/docs/maps-url-scheme).
+## External services
+- Open-Meteo: https://open-meteo.com/en/docs ; terms https://open-meteo.com/en/terms — personal noncommercial usage, live data subject to availability. Weather time zone is supplied by service; weather timestamps are displayed in KST.
+- NAVER Maps URL scheme: https://guide.ncloud-docs.com/docs/maps-url-scheme ; Google Maps URLs: https://developers.google.com/maps/documentation/urls/get-started
+- ChatGPT official mobile download and Voice guidance: https://chatgpt.com/download/ ; https://help.openai.com/en/articles/20001274-chatgpt-voice
+- SpeechRecognition availability and processing: https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition
+- GitHub upload: https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
 
-## Photographs
-All photographs below are Wikimedia Commons images. Credit and license are linked in the UI. Local copies are web-size source previews.
-
-- **Cheonggyecheon Stream** — [Cheonggyecheon Seoul 1.jpg](https://commons.wikimedia.org/wiki/File:Cheonggyecheon_Seoul_1.jpg), kallerna, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); local `assets/photo-cheonggye.jpg`.
-- **Gwangjang Market** — [Gwangjang Market, Seoul 01.jpg](https://commons.wikimedia.org/wiki/File:Gwangjang_Market%2C_Seoul_01.jpg), Bgag, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/); local `assets/photo-gwangjang.jpg`.
-- **Gyeongbokgung Palace** — [Front view of the Imperial Throne Hall Geunjeongjeon at Gyeongbokgung Palace with blue sky in Seoul.jpg](https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg), Basile Morin, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); local `assets/photo-gyeongbok.jpg`.
-- **Gimbap** — [Gimbap and danmuji.jpg](https://commons.wikimedia.org/wiki/File:Gimbap_and_danmuji.jpg), bryan..., [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/); local `assets/photo-gimbap.jpg`.
-- **Bindaetteok** — [Korean pancake-Bindaetteok-01.jpg](https://commons.wikimedia.org/wiki/File:Korean_pancake-Bindaetteok-01.jpg), moriza, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); local `assets/photo-bindae.jpg`.
-- **Dakgangjeong** — [Dak-gangjeong.jpg](https://commons.wikimedia.org/wiki/File:Dak-gangjeong.jpg), Dr 방원장, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); local `assets/photo-dak.jpg`.
-- **Bibimbap** — [Bibimbap, the symbol of Korea.jpg](https://commons.wikimedia.org/wiki/File:Bibimbap%2C_the_symbol_of_Korea.jpg), 2017019725 김채원, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); local `assets/photo-bibim.jpg`.
-- **Japchae** — [Japchae.jpg](https://commons.wikimedia.org/wiki/File:Japchae.jpg), 최광모, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); local `assets/photo-japchae.jpg`.
-- **Tteokbokki** — [Home made Tteokbokki.JPG](https://commons.wikimedia.org/wiki/File:Home_made_Tteokbokki.JPG), Teemeah, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); local `assets/photo-tteok.jpg`.
-
-## Illustrations
-Hero image, three four-panel comics, and sign-reference graphic are AI-generated illustrations, not evidence of real people, railway layouts, or exact signs. The older sign-reference graphic is included only as a visual illustration.
+## Photos
+- assets/photo-gyeongbok.jpg, Wikimedia Commons, Basile Morin, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg
+- assets/photo-cheonggye.jpg, Wikimedia Commons, kallerna, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Cheonggyecheon_Seoul_1.jpg
+- Both photos are unchanged web-size images licensed CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/
+- All illustrations and avatars are original AI-generated fictional travel art made for this guide, not a photograph or a guarantee of exact architecture, signs or event appearances. Story text is authored separately. No actual couple photo or identifying name/account has been included.

@@ -1,0 +1,155 @@
+[
+  {
+    "id": "light-gwang",
+    "name": "Seoul Light Gwanghwamun",
+    "ko": "서울라이트 광화문",
+    "start": "2026-12-11",
+    "end": "2027-01-10",
+    "description": "Evening media art on the gate; the official pages differ on exact hours, so verify the current schedule.",
+    "source": "https://www.seoullightgwanghwamun.com",
+    "query": "광화문광장 서울",
+    "comic": "festivals-1",
+    "dialogue": [
+      "The palace gate looks magical.",
+      "Let's see the light display.",
+      "Warm hands, warm hearts.",
+      "A beautiful evening."
+    ]
+  },
+  {
+    "id": "market-gwang",
+    "name": "Gwanghwamun Market",
+    "ko": "광화문 마켓",
+    "start": "2026-12-11",
+    "end": "2027-01-10",
+    "description": "Winter crafts and seasonal snacks at Gwanghwamun Square.",
+    "source": "https://www.winterfestival.co.kr/en/program-festivals",
+    "query": "광화문광장 서울",
+    "comic": "festivals-1",
+    "dialogue": [
+      "A winter market!",
+      "Let's browse handmade gifts.",
+      "Hot chocolate together.",
+      "One last look at the lights."
+    ]
+  },
+  {
+    "id": "lantern",
+    "name": "Seoul Lantern Festival",
+    "ko": "서울빛초롱축제",
+    "start": "2026-12-11",
+    "end": "2027-01-31",
+    "description": "Light sculptures from Cheonggye Plaza to Samilgyo Bridge. Official schedule: 18:00–23:00; check same-day notices.",
+    "source": "https://english.visitseoul.net/events/2026SeoulLanternFestival/ENPi0rhml",
+    "query": "청계광장 서울",
+    "comic": "historic-4",
+    "dialogue": [
+      "The stream is glowing.",
+      "Let's keep the path clear.",
+      "A warm break sounds good.",
+      "A winter memory together."
+    ]
+  },
+  {
+    "id": "bell",
+    "name": "New Year at Bosingak",
+    "ko": "보신각 제야의 종",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "description": "Official celebration spans Dec 31–Jan 1. Check live crowd restrictions and extended transit announcements; stay flexible.",
+    "source": "https://www.winterfestival.co.kr/en/program-festivals",
+    "query": "보신각 서울",
+    "comic": "festivals-2",
+    "dialogue": [
+      "A new year in Seoul.",
+      "Look at the old bell pavilion.",
+      "Let's watch from a comfortable spot.",
+      "Happy New Year!"
+    ]
+  },
+  {
+    "id": "skate",
+    "name": "Seoul Plaza ice rink",
+    "ko": "서울광장 스케이트장",
+    "start": "2026-12-18",
+    "end": "2027-02-09",
+    "description": "A seasonal outdoor ice rink near City Hall. Verify admission, session rules and weather closures. If recovering from injury, choose a low-risk activity.",
+    "source": "https://english.seoul.go.kr/2026-seoul-winter-festival/",
+    "query": "서울광장 스케이트장",
+    "comic": "festivals-4",
+    "dialogue": [
+      "That rink looks fun.",
+      "Let's check the session rules.",
+      "We can simply watch today.",
+      "A warm drink is enough."
+    ]
+  },
+  {
+    "id": "ddp-light",
+    "name": "Seoul Light DDP winter main show",
+    "ko": "서울라이트 DDP",
+    "start": "2026-12-17",
+    "end": "2026-12-31",
+    "description": "Official main media facade dates. 18:00–22:00 is the published usual time; check extended hours and countdown notice.",
+    "source": "https://english.visitseoul.net/events/SeoulLightDDP2026Winter/ENP4vpsb4",
+    "query": "동대문디자인플라자 서울",
+    "comic": "ddp-2",
+    "dialogue": [
+      "A different kind of architecture.",
+      "Look at the light on the walls.",
+      "Let's find a comfortable view.",
+      "What a beautiful show!"
+    ]
+  },
+  {
+    "id": "ddp-jan",
+    "name": "DDP January light program",
+    "ko": "DDP 1월 조명 프로그램",
+    "start": "2027-01-01",
+    "end": "2027-01-31",
+    "description": "Regular 365 light shows are planned after the main winter show. Do not expect the same year-end program; check DDP.",
+    "source": "https://www.winterfestival.co.kr/en/program-festivals",
+    "query": "동대문디자인플라자 서울",
+    "comic": "ddp-2",
+    "dialogue": [
+      "A new January evening.",
+      "Check the current program first.",
+      "Enjoy what is running today.",
+      "Another Seoul memory."
+    ]
+  },
+  {
+    "id": "seoulcon",
+    "name": "SEOULCon",
+    "ko": "서울콘",
+    "start": "2026-12-29",
+    "end": "2027-01-01",
+    "description": "Culture, K-pop, dance, beauty and creator events; verify individual access information.",
+    "source": "https://www.seoul-con.com/",
+    "query": "동대문디자인플라자 서울",
+    "comic": "ddp-2",
+    "dialogue": [
+      "What's on at DDP today?",
+      "We can explore art and design.",
+      "Check the event's access rules.",
+      "Let's choose our favorite part."
+    ]
+  },
+  {
+    "id": "ddp-count",
+    "name": "DDP New Year countdown",
+    "ko": "DDP 카운트다운",
+    "start": "2026-12-31",
+    "end": "2027-01-01",
+    "description": "A year-end celebration announced for DDP. Check same-day notices and crowded transit conditions.",
+    "source": "https://www.winterfestival.co.kr/en/program-festivals",
+    "query": "동대문디자인플라자 서울",
+    "comic": "festivals-3",
+    "dialogue": [
+      "It's almost a new year.",
+      "Look at the DDP lights.",
+      "A safe spot away from the crowd.",
+      "Happy New Year!"
+    ]
+  }
+]

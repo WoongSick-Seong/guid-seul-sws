@@ -1,19 +1,108 @@
-const CACHE='seoul-guide-2026-12-25-v1';
+// v2: full static guide cache; network-only for external services.
+const CACHE='seoul-adventure-guid-seul-sws-2026-12-25-v2.0.1';
 const CORE=[
- './','./index.html','./css/style.css','./js/app.js','./js/map.js','./data/content.json','./data/transit.json','./manifest.webmanifest',
- './assets/icon-192.png','./assets/icon-512.png','./assets/hero.png',
- './assets/comic-subway.png','./assets/comic-bus.png','./assets/comic-walk.png','./assets/transit-reference.png',
- './assets/photo-cheonggye.jpg','./assets/photo-gwangjang.jpg','./assets/photo-gyeongbok.jpg','./assets/photo-gimbap.jpg','./assets/photo-bindae.jpg','./assets/photo-dak.jpg','./assets/photo-bibim.jpg','./assets/photo-japchae.jpg','./assets/photo-tteok.jpg'
+  "./",
+  "./index.html",
+  "./manifest.webmanifest",
+  "./SOURCES.md",
+  "./assets/art/bonus-postcard.webp",
+  "./assets/art/coex-1.webp",
+  "./assets/art/coex-2.webp",
+  "./assets/art/coex-3.webp",
+  "./assets/art/coex-4.webp",
+  "./assets/art/coex-postcard.webp",
+  "./assets/art/common-1.webp",
+  "./assets/art/common-2.webp",
+  "./assets/art/common-3.webp",
+  "./assets/art/common-4.webp",
+  "./assets/art/ddp-1.webp",
+  "./assets/art/ddp-2.webp",
+  "./assets/art/ddp-3.webp",
+  "./assets/art/ddp-4.webp",
+  "./assets/art/ddp-postcard.webp",
+  "./assets/art/etiquette-1.webp",
+  "./assets/art/etiquette-2.webp",
+  "./assets/art/etiquette-3.webp",
+  "./assets/art/etiquette-4.webp",
+  "./assets/art/festivals-1.webp",
+  "./assets/art/festivals-2.webp",
+  "./assets/art/festivals-3.webp",
+  "./assets/art/festivals-4.webp",
+  "./assets/art/finale-postcard.webp",
+  "./assets/art/hanbok.webp",
+  "./assets/art/hannam-1.webp",
+  "./assets/art/hannam-2.webp",
+  "./assets/art/hannam-3.webp",
+  "./assets/art/hannam-4.webp",
+  "./assets/art/hannam-postcard.webp",
+  "./assets/art/hanok-1.webp",
+  "./assets/art/hanok-2.webp",
+  "./assets/art/hanok-3.webp",
+  "./assets/art/hanok-4.webp",
+  "./assets/art/hanok-postcard.webp",
+  "./assets/art/historic-1.webp",
+  "./assets/art/historic-2.webp",
+  "./assets/art/historic-3.webp",
+  "./assets/art/historic-4.webp",
+  "./assets/art/historic-postcard.webp",
+  "./assets/art/hongdae-1.webp",
+  "./assets/art/hongdae-2.webp",
+  "./assets/art/hongdae-3.webp",
+  "./assets/art/hongdae-4.webp",
+  "./assets/art/hongdae-postcard.webp",
+  "./assets/art/jamsil-1.webp",
+  "./assets/art/jamsil-2.webp",
+  "./assets/art/jamsil-3.webp",
+  "./assets/art/jamsil-4.webp",
+  "./assets/art/jamsil-postcard.webp",
+  "./assets/art/mangwon-1.webp",
+  "./assets/art/mangwon-2.webp",
+  "./assets/art/mangwon-3.webp",
+  "./assets/art/mangwon-4.webp",
+  "./assets/art/mangwon-postcard.webp",
+  "./assets/art/myeongdong-1.webp",
+  "./assets/art/myeongdong-2.webp",
+  "./assets/art/myeongdong-3.webp",
+  "./assets/art/myeongdong-4.webp",
+  "./assets/art/myeongdong-postcard.webp",
+  "./assets/art/seongsu-1.webp",
+  "./assets/art/seongsu-2.webp",
+  "./assets/art/seongsu-3.webp",
+  "./assets/art/seongsu-4.webp",
+  "./assets/art/seongsu-postcard.webp",
+  "./assets/icon-192.png",
+  "./assets/icon-512.png",
+  "./assets/photo-cheonggye.jpg",
+  "./assets/photo-gyeongbok.jpg",
+  "./assets/ui/hug.webp",
+  "./assets/ui/knot.webp",
+  "./assets/ui/man.webp",
+  "./assets/ui/ribbon-blue.webp",
+  "./assets/ui/ribbon-red.webp",
+  "./assets/ui/weather-cold.webp",
+  "./assets/ui/weather-hot.webp",
+  "./assets/ui/weather-night.webp",
+  "./assets/ui/weather-rain.webp",
+  "./assets/ui/weather-snow.webp",
+  "./assets/ui/weather-sunny.webp",
+  "./assets/ui/woman.webp",
+  "./css/style.css",
+  "./js/app.js",
+  "./js/zip.js",
+  "./data/content.json",
+  "./data/events.json",
+  "./data/phrases.json",
+  "./data/venues.json",
+  "./editions/winter-2026/profile.json",
+  "./editions/winter-2026/themes.json"
 ];
-self.addEventListener('install', event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('seoul-guide-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',event=>{
- const url=new URL(event.request.url);
- if(event.request.method!=='GET'||url.origin!==self.location.origin||!url.pathname.startsWith(new URL(self.registration.scope).pathname))return;
- if(event.request.mode==='navigate'){
-  event.respondWith(fetch(event.request).then(response=>response.ok?response:Promise.reject()).catch(()=>caches.match('./index.html')));
-  return;
- }
- if(!CORE.some(path=>new URL(path,self.registration.scope).pathname===url.pathname))return;
- event.respondWith(caches.match(event.request).then(cached=>cached||fetch(event.request)));
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>(k.startsWith('seoul-adventure-guid-seul-sws-')||k==='seoul-guide-2026-12-25-v1')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{
+ const r=e.request,u=new URL(r.url),scope=new URL(self.registration.scope);
+ if(r.method!=='GET'||u.origin!==scope.origin||!u.pathname.startsWith(scope.pathname))return;
+ if(r.mode==='navigate'){e.respondWith(fetch(r).then(v=>v.ok?v:Promise.reject()).catch(()=>caches.open(CACHE).then(c=>c.match('./index.html'))));return;}
+ const match=CORE.some(p=>new URL(p,scope).pathname===u.pathname);
+ if(!match)return;
+ e.respondWith(caches.open(CACHE).then(c=>c.match(r,{ignoreSearch:true})).then(v=>v||fetch(r)));
 });

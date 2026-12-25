@@ -1,0 +1,317 @@
+[
+  {
+    "category": "Basics",
+    "en": "Hello",
+    "ko": "안녕하세요",
+    "roman": "annyeonghaseyo",
+    "id": "p0"
+  },
+  {
+    "category": "Basics",
+    "en": "Thank you",
+    "ko": "감사합니다",
+    "roman": "gamsahamnida",
+    "id": "p1"
+  },
+  {
+    "category": "Basics",
+    "en": "Excuse me",
+    "ko": "실례합니다",
+    "roman": "sillyehamnida",
+    "id": "p2"
+  },
+  {
+    "category": "Basics",
+    "en": "I don't speak Korean well.",
+    "ko": "한국어를 잘 못해요.",
+    "roman": "hangugeoreul jal mothaeyo",
+    "id": "p3"
+  },
+  {
+    "category": "Basics",
+    "en": "Do you speak English?",
+    "ko": "영어 하세요?",
+    "roman": "yeongeo haseyo?",
+    "id": "p4"
+  },
+  {
+    "category": "Food",
+    "en": "Can I get this to go?",
+    "ko": "포장해 주세요.",
+    "roman": "pojanghae juseyo",
+    "id": "p5"
+  },
+  {
+    "category": "Food",
+    "en": "Can I eat here?",
+    "ko": "여기서 먹어도 돼요?",
+    "roman": "yeogiseo meogeodo dwaeyo?",
+    "id": "p6"
+  },
+  {
+    "category": "Food",
+    "en": "Is this spicy?",
+    "ko": "이거 매워요?",
+    "roman": "igeo maewoyo?",
+    "id": "p7"
+  },
+  {
+    "category": "Food",
+    "en": "Please make it less spicy.",
+    "ko": "덜 맵게 해 주세요.",
+    "roman": "deol maepge hae juseyo",
+    "id": "p8"
+  },
+  {
+    "category": "Food",
+    "en": "Please put the sauce on the side.",
+    "ko": "소스는 따로 주세요.",
+    "roman": "soseuneun ttaro juseyo",
+    "id": "p9"
+  },
+  {
+    "category": "Food",
+    "en": "What is in this?",
+    "ko": "이거에 뭐가 들어가요?",
+    "roman": "igeoe mwoga deureogayo?",
+    "id": "p10"
+  },
+  {
+    "category": "Food",
+    "en": "Do you have an English menu?",
+    "ko": "영어 메뉴판 있어요?",
+    "roman": "yeongeo menyupan isseoyo?",
+    "id": "p11"
+  },
+  {
+    "category": "Food",
+    "en": "Can I have two, please?",
+    "ko": "두 개 주세요.",
+    "roman": "du gae juseyo",
+    "id": "p12"
+  },
+  {
+    "category": "Food",
+    "en": "I have a food allergy.",
+    "ko": "음식 알레르기가 있어요.",
+    "roman": "eumsik allereugiga isseoyo",
+    "id": "p13"
+  },
+  {
+    "category": "Food",
+    "en": "Does this contain peanuts?",
+    "ko": "이거 땅콩 들어가요?",
+    "roman": "igeo ttangkong deureogayo?",
+    "id": "p14"
+  },
+  {
+    "category": "Shopping",
+    "en": "How much is this?",
+    "ko": "이거 얼마예요?",
+    "roman": "igeo eolmayeyo?",
+    "id": "p15"
+  },
+  {
+    "category": "Shopping",
+    "en": "Can I pay by card?",
+    "ko": "카드 결제 돼요?",
+    "roman": "kadeu gyeolje dwaeyo?",
+    "id": "p16"
+  },
+  {
+    "category": "Shopping",
+    "en": "Can I have a receipt?",
+    "ko": "영수증 주세요.",
+    "roman": "yeongsujeung juseyo",
+    "id": "p17"
+  },
+  {
+    "category": "Shopping",
+    "en": "Do you have a larger size?",
+    "ko": "더 큰 사이즈 있어요?",
+    "roman": "deo keun saijeu isseoyo?",
+    "id": "p18"
+  },
+  {
+    "category": "Shopping",
+    "en": "Can I try this on?",
+    "ko": "입어 봐도 돼요?",
+    "roman": "ibeo bwado dwaeyo?",
+    "id": "p19"
+  },
+  {
+    "category": "Shopping",
+    "en": "Is a tax refund available?",
+    "ko": "택스 리펀 돼요?",
+    "roman": "taekseu ripeon dwaeyo?",
+    "id": "p20"
+  },
+  {
+    "category": "Transit",
+    "en": "Where is the nearest subway station?",
+    "ko": "가까운 지하철역이 어디예요?",
+    "roman": "gakkaun jihacheollyeogi eodiyeyo?",
+    "id": "p21"
+  },
+  {
+    "category": "Transit",
+    "en": "Which way is this exit?",
+    "ko": "이 출구는 어느 쪽이에요?",
+    "roman": "i chulguneun eoneu jjogieyo?",
+    "id": "p22"
+  },
+  {
+    "category": "Transit",
+    "en": "Does this train go to this station?",
+    "ko": "이 열차가 이 역에 가나요?",
+    "roman": "i yeolchaga i yeoge ganayo?",
+    "id": "p23"
+  },
+  {
+    "category": "Transit",
+    "en": "Where do I transfer?",
+    "ko": "어디서 갈아타요?",
+    "roman": "eodiseo garatayo?",
+    "id": "p24"
+  },
+  {
+    "category": "Transit",
+    "en": "Does this bus go here?",
+    "ko": "이 버스가 여기 가나요?",
+    "roman": "i beoseuga yeogi ganayo?",
+    "id": "p25"
+  },
+  {
+    "category": "Transit",
+    "en": "Please take me to this address.",
+    "ko": "이 주소로 가 주세요.",
+    "roman": "i jusoro ga juseyo",
+    "id": "p26"
+  },
+  {
+    "category": "Transit",
+    "en": "Please top up my T-money card.",
+    "ko": "티머니 카드 충전해 주세요.",
+    "roman": "timeoni kadeu chungjeonhae juseyo",
+    "id": "p27"
+  },
+  {
+    "category": "Transit",
+    "en": "Please check the balance.",
+    "ko": "잔액 확인해 주세요.",
+    "roman": "janaek hwaginhae juseyo",
+    "id": "p28"
+  },
+  {
+    "category": "Daily life",
+    "en": "Where is the restroom?",
+    "ko": "화장실이 어디예요?",
+    "roman": "hwajangsiri eodiyeyo?",
+    "id": "p29"
+  },
+  {
+    "category": "Daily life",
+    "en": "Where is the nearest pharmacy?",
+    "ko": "가까운 약국이 어디예요?",
+    "roman": "gakkaun yakgugi eodiyeyo?",
+    "id": "p30"
+  },
+  {
+    "category": "Daily life",
+    "en": "Can I use Wi-Fi?",
+    "ko": "와이파이 쓸 수 있어요?",
+    "roman": "waipai sseul su isseoyo?",
+    "id": "p31"
+  },
+  {
+    "category": "Daily life",
+    "en": "Do you have a bag?",
+    "ko": "봉투 있어요?",
+    "roman": "bongtu isseoyo?",
+    "id": "p32"
+  },
+  {
+    "category": "Daily life",
+    "en": "Where can I throw this away?",
+    "ko": "이거 어디에 버려요?",
+    "roman": "igeo eodie beoryeoyo?",
+    "id": "p33"
+  },
+  {
+    "category": "Help",
+    "en": "Please help me.",
+    "ko": "도와주세요.",
+    "roman": "dowajuseyo",
+    "id": "p34"
+  },
+  {
+    "category": "Help",
+    "en": "I need an interpreter.",
+    "ko": "통역이 필요해요.",
+    "roman": "tongyeogi piryohaeyo",
+    "id": "p35"
+  },
+  {
+    "category": "Help",
+    "en": "Please call an ambulance.",
+    "ko": "구급차 불러 주세요.",
+    "roman": "gugeupcha bulleo juseyo",
+    "id": "p36"
+  },
+  {
+    "category": "Help",
+    "en": "Please call the police.",
+    "ko": "경찰 불러 주세요.",
+    "roman": "gyeongchal bulleo juseyo",
+    "id": "p37"
+  },
+  {
+    "category": "Help",
+    "en": "I need to go to a hospital.",
+    "ko": "병원에 가야 해요.",
+    "roman": "byeongwone gaya haeyo",
+    "id": "p38"
+  },
+  {
+    "id": "plus1",
+    "category": "Food",
+    "en": "Can you show us the menu?",
+    "ko": "메뉴판 보여 주세요.",
+    "roman": "menyupan boyeo juseyo"
+  },
+  {
+    "id": "plus2",
+    "category": "Shopping",
+    "en": "Can I try this on?",
+    "ko": "입어 봐도 돼요?",
+    "roman": "ibeo bwado dwaeyo?"
+  },
+  {
+    "id": "plus3",
+    "category": "Transit",
+    "en": "Which exit should we use?",
+    "ko": "몇 번 출구로 나가야 해요?",
+    "roman": "myeot beon chulguro nagaya haeyo?"
+  },
+  {
+    "id": "plus4",
+    "category": "Health & help",
+    "en": "Please speak slowly.",
+    "ko": "천천히 말해 주세요.",
+    "roman": "cheoncheonhi malhae juseyo"
+  },
+  {
+    "id": "plus5",
+    "category": "Health & help",
+    "en": "Where is the nearest pharmacy?",
+    "ko": "가까운 약국이 어디예요?",
+    "roman": "gakkaun yakgugi eodiyeyo?"
+  },
+  {
+    "id": "plus6",
+    "category": "Health & help",
+    "en": "Please call 119.",
+    "ko": "119에 전화해 주세요.",
+    "roman": "il-il-gu-e jeonhwahae juseyo"
+  }
+]
